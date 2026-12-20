@@ -476,6 +476,9 @@ def render_page(lang: str, slug: str, title: str, desc: str, body: str, jsonld: 
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 {head_extra()}<link rel="icon" href="{ICON_HREF}">
+<link rel="preload" href="/assets/fonts/barlow-condensed-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/barlow-condensed-latin-ext-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/archivo-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 {seo_head(lang, slug, title, desc, jsonld)}
 </head>
@@ -588,7 +591,7 @@ def hero_slider(lang: str) -> str:
             f'--d:{340 + k * 190}ms;--od:{(last - k) * 70}ms"></i>'
             for k, pole in enumerate(spec["poles"]) for x, y, s in pole)
         slides.append(f'<figure class="hero-slide{on}" data-slide><span class="hero-frame" style="--ar:{iw / ih:.4f}">'
-                      f'<img class="hero-img" src="/{SCENE_XL[code]}" alt="{e(name)}" {load_attr}>'
+                      f'<img class="hero-img" src="/{SCENE_XL[code]}" alt="{e(name)}" width="{iw}" height="{ih}" {load_attr}>'
                       f'<span class="hero-lamps" aria-hidden="true">{lamps}</span></span></figure>')
         index.append(f'<li class="hi-item{on}" data-go="{i}"><button type="button" class="hi-btn" aria-label="{e(name)}">'
                      f'<span class="mono">{i + 1:02d}</span><b>{e(code)}</b><i class="hi-bar"><i></i></i></button>'
@@ -1614,6 +1617,9 @@ def page_entry() -> str:
 <title>Decoiz · Dekoratif aydınlatma direkleri</title>
 <meta name="description" content="Decoiz · Dekoratif aydınlatma direkleri">
 {head_extra()}<link rel="icon" href="{ICON_HREF}">
+<link rel="preload" href="/assets/fonts/barlow-condensed-latin-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/barlow-condensed-latin-ext-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/archivo-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body data-lang="tr" data-page="entry" data-entry>
