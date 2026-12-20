@@ -151,16 +151,19 @@
     return span > 0 ? clamp01(-sec.getBoundingClientRect().top / span) : 1;
   };
 
-  // Home slider: full-screen scenes; each new scene "switches its lights on" (dark -> lit).
+  // Home slider: full-screen night scenes. Each new scene starts dark and its lamps come on one
+  // pole after another, nearest first; then the street brightens. One button switches the lights
+  // off (the show stops in the dark) and on again (the lamps light up in order, the show goes on).
   const slider = document.querySelector('[data-slider]');
   if (slider) {
     const slides = Array.from(slider.querySelectorAll('[data-slide]'));
     const items = Array.from(slider.querySelectorAll('[data-go]'));
-    const pauseBtn = slider.querySelector('[data-pause]');
+    const lightBtn = slider.querySelector('[data-light]');
     const DUR = 6500;
     let cur = 0;
     let timer = null;
-    let paused = reduce;
+    let lit = true;
+    const paused = () => reduce || !lit;
     let started = false;
     slider.style.setProperty('--dur', `${DUR}ms`);
     const restartBar = () => {
@@ -172,7 +175,7 @@
     };
     const schedule = () => {
       clearTimeout(timer);
-      if (!paused && started && !document.hidden) timer = setTimeout(() => show(cur + 1), DUR);
+      if (!paused() && started && !document.hidden) timer = setTimeout(() => show(cur + 1), DUR);
     };
     const show = (i) => {
       const next = (i + slides.length) % slides.length;
@@ -187,17 +190,23 @@
       setTimeout(() => prev.classList.remove('is-prev'), 1500);
       schedule();
     };
-    items.forEach((it) => it.querySelector('button').addEventListener('click', () => show(Number(it.dataset.go))));
-    const setPaused = (value) => {
-      paused = value;
-      slider.classList.toggle('is-paused', paused);
-      if (pauseBtn) {
-        pauseBtn.setAttribute('aria-pressed', String(paused));
-        pauseBtn.setAttribute('aria-label', paused ? pauseBtn.dataset.labelPlay : pauseBtn.dataset.labelPause);
+    const setLights = (value) => {
+      lit = value;
+      slider.classList.toggle('is-off', !lit);
+      slider.classList.toggle('is-paused', paused());
+      if (lightBtn) {
+        lightBtn.classList.toggle('is-on', lit);
+        const label = lit ? lightBtn.dataset.labelOff : lightBtn.dataset.labelOn;
+        lightBtn.querySelector('.hl-text').textContent = label;
       }
-      if (paused) clearTimeout(timer); else { restartBar(); schedule(); }
+      if (paused()) clearTimeout(timer); else { restartBar(); schedule(); }
     };
-    if (pauseBtn) pauseBtn.addEventListener('click', () => setPaused(!paused));
+    // Picking a scene in the dark switches the lights back on.
+    items.forEach((it) => it.querySelector('button').addEventListener('click', () => {
+      show(Number(it.dataset.go));
+      if (!lit) setLights(true);
+    }));
+    if (lightBtn) lightBtn.addEventListener('click', () => setLights(!lit));
     document.addEventListener('visibilitychange', () => { if (document.hidden) clearTimeout(timer); else { restartBar(); schedule(); } });
     // Start once the intro has finished and the first scene is lit.
     slider.classList.add('is-waiting');
@@ -209,22 +218,55 @@
       schedule();
     };
     if (body.classList.contains('lights-on')) start(); else window.addEventListener('decoiz:lights', start, { once: true });
-    setPaused(paused);
+    setLights(true);
   }
 
   // Elevation sheet: pointing at a pole (or its row) lights that pole and dims the others.
+  // On phones (same media query as the CSS) the sheet sits beside the list and stays on screen;
+  // scrolling walks through the families: the row opens and the drawing slides to its pole.
+  const elevMq = window.matchMedia('(max-width: 980px) and (prefers-reduced-motion: no-preference)');
   document.querySelectorAll('[data-elev]').forEach((el) => {
     const keys = Array.from(el.querySelectorAll('[data-elev-key]'));
+    const track = el.closest('[data-elev-track]');
+    const strip = el.querySelector('.elev-poles');
+    const draw = el.querySelector('.elev-draw');
+    const poles = Array.from(el.querySelectorAll('.elev-pole'));
+    const pips = Array.from(el.querySelectorAll('[data-pip]'));
+    const scrollMode = () => Boolean(track && strip && draw && poles.length) && elevMq.matches;
     const set = (k) => {
       if (k === null) el.removeAttribute('data-active'); else el.dataset.active = k;
       keys.forEach((n) => n.classList.toggle('is-on', n.dataset.elevKey === k));
+      pips.forEach((p) => p.classList.toggle('is-on', p.dataset.pip === k));
     };
     keys.forEach((n) => {
-      n.addEventListener('pointerenter', () => set(n.dataset.elevKey));
-      n.addEventListener('pointerleave', () => set(null));
-      n.addEventListener('focus', () => set(n.dataset.elevKey));
-      n.addEventListener('blur', () => set(null));
+      n.addEventListener('pointerenter', () => { if (!scrollMode()) set(n.dataset.elevKey); });
+      n.addEventListener('pointerleave', () => { if (!scrollMode()) set(null); });
+      n.addEventListener('focus', () => { if (!scrollMode()) set(n.dataset.elevKey); });
+      n.addEventListener('blur', () => { if (!scrollMode()) set(null); });
     });
+    if (!track) return;
+    let current = -1;
+    const pan = (k) => {
+      const p = poles[k];
+      const x = draw.clientWidth / 2 - (strip.offsetLeft + p.offsetLeft + p.offsetWidth / 2);
+      strip.style.setProperty('--pan', `${x.toFixed(1)}px`);
+    };
+    const update = () => {
+      if (!scrollMode()) {
+        if (current !== -1) { current = -1; set(null); strip.style.removeProperty('--pan'); }
+        return;
+      }
+      const stick = parseFloat(getComputedStyle(el).top) || 0;
+      const span = track.offsetHeight - el.offsetHeight;
+      const p = span > 0 ? clamp01((stick - track.getBoundingClientRect().top) / span) : 0;
+      const k = Math.min(poles.length - 1, Math.floor(p * poles.length));
+      if (k !== current) { current = k; set(String(k)); }
+      pan(k);
+    };
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    if (elevMq.addEventListener) elevMq.addEventListener('change', update);
+    update();
   });
 
   // Production line: the scroll position builds the pole (drawing, cut steel, welding sparks,
