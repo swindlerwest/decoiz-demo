@@ -1,0 +1,535 @@
+{
+  "lang": "de",
+  "name": "Deutsch",
+  "locale": "de-DE",
+  "dir": "ltr",
+  "site_title": "Decoiz · Dekorative Lichtmasten",
+  "site_description": "Dekorative, TEDAŞ-Typ-, Park- und Straßenlichtmasten, hergestellt in Kahramankazan bei Ankara. Export in 18 Länder.",
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "nav": {
+      "products": "Produkte",
+      "corporate": "Unternehmen",
+      "about": "Über uns",
+      "vision": "Vision und Mission",
+      "production": "Produktion",
+      "certificates": "Qualitätszertifikate",
+      "sustainability": "Nachhaltigkeit",
+      "careers": "Karriere",
+      "references": "Referenzen",
+      "blog": "Wissenszentrum",
+      "contact": "Kontakt",
+      "quote": "Angebot anfordern",
+      "language": "Sprache",
+      "menu": "Menü"
+    },
+    "cta": {
+      "quote": "Angebot anfordern",
+      "products": "Produkte entdecken",
+      "whatsapp": "Per WhatsApp schreiben",
+      "contact": "Kontakt",
+      "back": "Alle Produkte",
+      "pdf": "Zertifikat ansehen (PDF)",
+      "add": "Zur Angebotsliste hinzufügen",
+      "added": "In Ihrer Angebotsliste",
+      "remove": "Von der Liste entfernen",
+      "send": "Senden",
+      "start": "Zur Website",
+      "all": "Alle",
+      "read": "Artikel lesen"
+    },
+    "map": {
+      "title": "Weltkarte",
+      "hint": "Klicken Sie auf ein Land, um die Website in dessen Sprache zu öffnen.",
+      "legend_export": "Exportland",
+      "legend_full": "Vollständige Sprachunterstützung",
+      "legend_pending": "Übersetzung in Vorbereitung (öffnet auf Englisch)",
+      "choose": "Sprache wählen",
+      "pending_note": "Die vollständige Übersetzung für die Sprache dieses Landes ist noch nicht fertig. Die Website öffnet sich auf Englisch.",
+      "origin": "Start: Kahramankazan / Ankara",
+      "regions_word": "Regionen",
+      "from": "Abgang",
+      "from_place": "Kahramankazan / Ankara",
+      "dest": "Ziel",
+      "region": "Region",
+      "distance": "Luftlinie",
+      "km": "km",
+      "drag": "Ziehen Sie, um den Globus zu drehen, und klicken Sie auf ein Land, um die Seite in seiner Sprache zu öffnen."
+    },
+    "footer": {
+      "address_label": "Adresse",
+      "contact_label": "Kontakt",
+      "quick": "Schnellzugriff",
+      "rights": "© Decoiz · Präsentationsversion",
+      "demo": "Designvorschlag · Eine für Decoiz erstellte Demo, nicht die offizielle Website des Unternehmens."
+    },
+    "product": {
+      "specs": "Technische Daten",
+      "related": "Weitere Modelle dieser Familie",
+      "family": "Produktfamilie",
+      "code": "Modellcode",
+      "count": "Modelle",
+      "quote_title": "Ihre Angebotsliste",
+      "quote_empty": "Ihre Angebotsliste ist leer. Fügen Sie Modelle über die Produktseiten hinzu.",
+      "quote_goto": "Zum Angebotsformular",
+      "quote_count": "Modelle ausgewählt"
+    },
+    "form": {
+      "name": "Vor- und Nachname",
+      "company": "Firma / Organisation",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "code": "Produktcode (optional)",
+      "qty": "Menge (optional)",
+      "place": "Lieferort (Stadt / Land)",
+      "note": "Projektnotiz (optional)",
+      "topic": "Thema",
+      "topic_options": [
+        "Verkauf",
+        "Export",
+        "Feedback / Beschwerde",
+        "Sonstiges"
+      ],
+      "kvkk": "Ich habe die Datenschutzhinweise gelesen und stimme zu, dass meine Angaben zur Bearbeitung meiner Anfrage verarbeitet werden.",
+      "demo": "Das Absenden des Formulars ist in dieser Präsentationsversion nicht angebunden. Es wurde nichts gespeichert."
+    },
+    "slider": {
+      "pause": "Diashow anhalten",
+      "play": "Diashow starten"
+    }
+  },
+  "home": {
+    "eyebrow": "Dekorative Lichtmasten · Ankara",
+    "title": "Die neue Form des Lichts.",
+    "lead": "In unserer Fabrik in Kahramankazan entwerfen, feuerverzinken und versenden wir dekorative, TEDAŞ-Typ-, Park- und Straßenlichtmasten in 18 Länder.",
+    "stats": [
+      {
+        "v": "130.000",
+        "l": "Jährliche Leuchtenkapazität"
+      },
+      {
+        "v": "5.000 m²",
+        "l": "Überdachte Produktionsfläche"
+      },
+      {
+        "v": "18",
+        "l": "Exportländer"
+      },
+      {
+        "v": "121",
+        "l": "Modelle im Katalog"
+      }
+    ],
+    "families_title": "Vier Hauptproduktfamilien",
+    "featured_title": "Ausgewählte Masten",
+    "world_title": "Von einer Fabrik in die Welt",
+    "world_lead": "Die leuchtenden Punkte auf der Karte sind unsere Exportländer. Wählen Sie eines, dann öffnen wir die Website in dessen Sprache.",
+    "process_title": "Ein Mast in sechs Schritten",
+    "certs_title": "Licht nach Norm gefertigt",
+    "refs_title": "Städte vertrauen uns",
+    "export_title": "Masten leuchten in 18 Ländern",
+    "blog_title": "Wissenszentrum",
+    "cta_title": "Lassen Sie uns Ihr Projekt gemeinsam beleuchten.",
+    "cta_text": "Nennen Sie Produktcode, Menge und Projektstandort. Wir antworten am selben Werktag.",
+    "elev_label": "Ansicht · maßstabsgetreu",
+    "elev_person": "Mensch · 1,75 m",
+    "elev_unit": "m",
+    "elev_hint": "Zeigen Sie auf einen Mast",
+    "plate_label": "Herstellerschild · Kahramankazan / Ankara"
+  },
+  "families": {
+    "Dekoratif Tasarım Direkler": {
+      "id": "dekoratif",
+      "label": "Dekoratives Design",
+      "text": "Masten mit lasergeschnittenen Mustern, Logopaneelen und individuellen Auslegerformen für Plätze, Boulevards und Stadteingänge."
+    },
+    "Tedaş Tip Onaylı Direkler": {
+      "id": "tedas",
+      "label": "TEDAŞ-Typ",
+      "text": "Gehweg- und Straßenmasten gemäß der technischen TEDAŞ-Spezifikation, bereit für Ausschreibungsunterlagen."
+    },
+    "Yol ve Refüj Direkleri": {
+      "id": "yol",
+      "label": "Straße und Mittelstreifen",
+      "text": "Hohe, robuste Masten für Mittelstreifen, breite Straßen und Kreuzungen."
+    },
+    "Irak Tip Direkler": {
+      "id": "irak",
+      "label": "Irak-Typ",
+      "text": "Mastmodelle für Beleuchtungsprojekte nach irakischem Typ."
+    },
+    "Park ve Bahçe Direkleri": {
+      "id": "park",
+      "label": "Park und Garten",
+      "text": "Elegante, leichte Masten für Fußwege, Parks und Wohnanlagen."
+    },
+    "Alüminyum Profil Direkler": {
+      "id": "aluminyum",
+      "label": "Aluminiumprofil",
+      "text": "Leichte, korrosionsbeständige Masten aus 6063TS-Aluminiumprofil."
+    },
+    "Bolard ve Aydınlatmalı Bank": {
+      "id": "bolard",
+      "label": "Poller und Bänke",
+      "text": "Beleuchtete Poller und Bänke für Fußgängerbereiche."
+    }
+  },
+  "pages": {
+    "about": {
+      "eyebrow": "Unternehmen",
+      "title": "Synonym für Ästhetik und Qualität in der Beleuchtung.",
+      "lead": "Dekorative Lichtmasten, Straßenbeleuchtungssysteme und Lösungen für Park und Garten: von der Planung bis zum Versand, in einer Fabrik.",
+      "about_title": "Wer wir sind",
+      "about_body": [
+        "Decoiz gehört gemessen an Export und Beschäftigung zu den großen Herstellern von Lichtmasten in der Türkei.",
+        "In unserer 5.000 m² großen Halle produzieren wir mit 150 Beschäftigten jährlich 130.000 Leuchten und exportieren in 18 Länder.",
+        "Unsere dekorativen Masten, Straßen- und Stadtbeleuchtungssysteme sowie Park- und Gartenlösungen erfüllen die unterschiedlichen Anforderungen unserer Kunden; energieeffiziente Technologien unterstützen die Energieeinsparung."
+      ],
+      "manager": {
+        "name": "Adnan Otuzoğlu",
+        "role": "Geschäftsführer"
+      },
+      "facts": [
+        {
+          "v": "5.000 m²",
+          "l": "Überdachte Produktionsfläche"
+        },
+        {
+          "v": "150",
+          "l": "Fachteam"
+        },
+        {
+          "v": "130.000",
+          "l": "Jährliche Leuchtenkapazität"
+        },
+        {
+          "v": "18",
+          "l": "Exportländer"
+        }
+      ],
+      "groups_title": "Unsere Konzerngesellschaften",
+      "groups_lead": "Unsere internationale Präsenz pflegen wir über unsere Konzerngesellschaften.",
+      "groups": [
+        {
+          "t": "Decoiz Außenhandel",
+          "x": "Export der Decoiz-Produkte und internationale Handelsaktivitäten."
+        },
+        {
+          "t": "ADKO Defence",
+          "x": "Internationale Marketing- und Exportmarke für die Beleuchtungs- und Verteidigungsindustrie (Defense Industry Lighting Marketing)."
+        }
+      ]
+    },
+    "vision": {
+      "eyebrow": "Unternehmen",
+      "title": "Die nächtliche Handschrift der Städte.",
+      "lead": "Wir sehen Beleuchtung nicht nur als Licht, sondern als Identität einer Stadt.",
+      "vision_label": "Unsere Vision",
+      "vision": "Mit Design, Qualität und langer Lebensdauer die erste Adresse für dekorative Lichtmasten zu sein, die die nächtliche Silhouette von Städten in der Türkei und in jedem Exportland prägt.",
+      "mission_label": "Unsere Mission",
+      "mission": "Städten, Bauunternehmen und Planern normgerechte, ästhetische und sichere Lichtmasten zuverlässig, termingerecht und mit messbarer Qualität in nachhaltiger Fertigung zu liefern.",
+      "values_title": "Vier Grundsätze",
+      "values": [
+        {
+          "t": "Qualität",
+          "x": "Wir fertigen jeden Mast auf Basis von Normen, Messung und Prüfung. Qualität ist kein Kontrollschritt am Ende, sondern die Produktion selbst."
+        },
+        {
+          "t": "Design",
+          "x": "Wir verstehen den Lichtmast als Silhouette einer Stadt und gestalten Ästhetik gemeinsam mit der Funktion."
+        },
+        {
+          "t": "Vertrauen",
+          "x": "Wir halten Termine, Spezifikationen und Maße ein, die wir zusagen, und bauen langfristige Beziehungen auf."
+        },
+        {
+          "t": "Verantwortung",
+          "x": "Wir übernehmen Verantwortung für die Umwelt, unsere Mitarbeitenden und die Städte, in deren Straßen unsere Masten leuchten."
+        }
+      ]
+    },
+    "production": {
+      "eyebrow": "Produktion",
+      "title": "Vom Zuschnitt zum Licht.",
+      "lead": "Planung, Zuschnitt, Schweißen, Feuerverzinkung, Lackierung und Prüfung: Jeder Mast entsteht unter einem Dach in unserer Fabrik in Kahramankazan.",
+      "facts": [
+        {
+          "l": "Überdachte Produktionsfläche",
+          "v": "5.000 m²"
+        },
+        {
+          "l": "Team",
+          "v": "150 Personen"
+        },
+        {
+          "l": "Jährliche Kapazität",
+          "v": "130.000 Leuchten"
+        },
+        {
+          "l": "Werkstoffe",
+          "v": "Stahl ST37 · Aluminium 6063"
+        },
+        {
+          "l": "Oberfläche",
+          "v": "Feuerverzinkung + Pulverbeschichtung"
+        },
+        {
+          "l": "Standort",
+          "v": "Kahramankazan / Ankara"
+        }
+      ],
+      "steps_title": "Ein Mast in sechs Schritten",
+      "steps": [
+        {
+          "t": "Konstruktion und Planung",
+          "x": "Mastform, Höhe und Auslegerabstand werden nach Stadtbild, Straßenklasse und Lichtberechnung festgelegt."
+        },
+        {
+          "t": "Zuschnitt und Biegen",
+          "x": "Stahlrohre ST37, Kastenprofile und Aluminiumprofile 6063 werden auf Laser- und CNC-Linien geschnitten und gebogen."
+        },
+        {
+          "t": "Schweißen und Montage",
+          "x": "Schaft, Ausleger und Dekorpaneele werden in Vorrichtungen gefügt; Sockel und Verbindungen werden maßlich geprüft."
+        },
+        {
+          "t": "Feuerverzinkung",
+          "x": "Zinküberzug nach EN ISO 1461 und ASTM A123 schützt vor Korrosion."
+        },
+        {
+          "t": "Elektrostatische Lackierung",
+          "x": "Pulverlack in RAL 9006, 7016, 1003, 9005 oder Sonderfarbe; Logopaneele werden mit LED-Beleuchtung vorbereitet."
+        },
+        {
+          "t": "Qualitätskontrolle und Versand",
+          "x": "Masten werden vermessen, auf Schichtdicke und Lichtfunktion geprüft, verpackt und in die gesamte Türkei und in 18 Länder versandt."
+        }
+      ]
+    },
+    "certificates": {
+      "eyebrow": "Unternehmen",
+      "title": "Licht nach Norm gefertigt.",
+      "lead": "Unsere Zertifikate für Qualität, Umwelt, Arbeitssicherheit und Produkte. Aktuelle PDF-Kopien stellen wir auf Anfrage bereit.",
+      "items": [
+        {
+          "id": "iso9001",
+          "t": "Qualitätsmanagementsystem",
+          "x": "Planung, Fertigung und Vertrieb von Park-, Garten- und Straßenlichtmasten aus Aluminium und Stahl."
+        },
+        {
+          "id": "iso14001",
+          "t": "Umweltmanagementsystem",
+          "x": "Überwachung der Umweltauswirkungen der Produktion, Abfalltrennung und effiziente Nutzung von Ressourcen."
+        },
+        {
+          "id": "iso45001",
+          "t": "Arbeitsschutz",
+          "x": "Gefährdungsbeurteilung, Schulung und Management präventiver Maßnahmen an Schneid-, Schweiß- und Lackierlinien."
+        },
+        {
+          "id": "en3834",
+          "t": "Schweißqualität",
+          "x": "Qualitätsanforderungen für das Schmelzschweißen metallischer Werkstoffe: geschweißte Stahlkonstruktionsprodukte."
+        },
+        {
+          "id": "en40-5",
+          "t": "Stahl-Lichtmasten",
+          "x": "Leistungserklärung gemäß Bauproduktenverordnung (305/2011/EU), CE."
+        },
+        {
+          "id": "en40-6",
+          "t": "Aluminium-Lichtmasten",
+          "x": "Leistungserklärung gemäß Bauproduktenverordnung (305/2011/EU), CE."
+        },
+        {
+          "id": "tse",
+          "t": "Kriterien-Konformitätszertifikat",
+          "x": "Dekorative Lichtmasten aus lackiertem Rohrprofil; Ein-, Zwei-, Drei- und Vierwegtypen."
+        },
+        {
+          "id": "iso1461",
+          "t": "Feuerverzinkung",
+          "x": "Langlebiger Zinküberzug gegen Korrosion an Stahlmasten; konform zu ASTM A123."
+        },
+        {
+          "id": "tedas",
+          "t": "Spezifikationskonformität",
+          "x": "Masten vom TEDAŞ-Typ, gefertigt gemäß der technischen Spezifikation der türkischen Stromverteilungsgesellschaft TEDAŞ."
+        }
+      ],
+      "no_label": "Zertifikatsnr.",
+      "body_label": "Ausgestellt von",
+      "valid_label": "Gültig bis",
+      "request_title": "Aktuelle Zertifikate für Ihre Ausschreibungsunterlagen",
+      "request_text": "Wir stellen aktuelle Kopien von Zertifikaten, Prüfberichten und Messungen der Zinkschichtdicke für Ihre Ausschreibungs- und Eignungsunterlagen bereit.",
+      "request_cta": "Zertifikate anfordern"
+    },
+    "sustainability": {
+      "eyebrow": "Unternehmen",
+      "title": "Langlebige Produkte, Licht dort, wo es hingehört.",
+      "lead": "Nachhaltigkeit wenden wir bei der Materialwahl, der Beschichtung, der Lichtlenkung und den Arbeitsbedingungen an, nicht nur im Bericht.",
+      "pillars": [
+        {
+          "t": "Umwelt",
+          "tag": "ISO 14001",
+          "x": [
+            "Feuerverzinkung schützt langfristig vor Korrosion: weniger Wartung, weniger Ersatz.",
+            "Stahl und Aluminium sind recycelbar; Produktionsabfälle werden getrennt und dem Recycling zugeführt.",
+            "Elektrostatische Pulverlacke enthalten keine Lösemittel; überschüssiges Pulver wird zurückgewonnen und wiederverwendet."
+          ]
+        },
+        {
+          "t": "Energie und Lichtverschmutzung",
+          "tag": "EN 13201",
+          "x": [
+            "Gehäuse passend für LED-Leuchten; gleichmäßige Ausleuchtung mit weniger Masten durch richtige Höhe und Abstand.",
+            "Mit nach unten gerichteten Leuchten und passendem Auslegerabstand verringern wir das Licht, das in den Himmel strahlt.",
+            "Für Projekte bieten wir eine vorläufige Lichtberechnung an, damit nicht mehr Licht als nötig installiert wird."
+          ]
+        },
+        {
+          "t": "Arbeitsschutz",
+          "tag": "ISO 45001",
+          "x": [
+            "Gefährdungsbeurteilung und regelmäßige Schulungen an Schneid-, Schweiß- und Verzinkungslinien.",
+            "Persönliche Schutzausrüstung und Maschinenschutz sind an jeder Linie Standard.",
+            "Beinahe-Unfälle werden erfasst und in präventive Maßnahmen überführt."
+          ]
+        },
+        {
+          "t": "Qualität und Rückverfolgbarkeit",
+          "tag": "ISO 9001",
+          "x": [
+            "Jeder Produktcode ist über Material-, Beschichtungs- und Lackdaten rückverfolgbar.",
+            "Messungen der Zinkschichtdicke und Maßkontrollen werden vor dem Versand dokumentiert.",
+            "Ersatzteile und die Passung von Ausleger und Leuchte bleiben über viele Jahre gewährleistet."
+          ]
+        },
+        {
+          "t": "Gesellschaft",
+          "tag": "Kahramankazan",
+          "x": [
+            "Mit unserem Team von 150 Personen in Kahramankazan leisten wir einen Beitrag zur lokalen Beschäftigung.",
+            "Wir bieten Praktikumsplätze für Schülerinnen, Schüler und Studierende in der Produktion.",
+            "Wir fertigen Produkte, die Stadtparks und Straßen sicherer machen."
+          ]
+        }
+      ],
+      "dark_title": "Eine Nacht, die es wert ist, geschützt zu werden.",
+      "dark_text": "Licht fällt nur dort, wo es gebraucht wird. Mit richtiger Höhe, richtigem Abstand und nach unten gerichteten Leuchten bleibt der Himmel dunkel, Blendung und Energieverlust sinken.",
+      "dark_correct": "Richtig ausgerichtet",
+      "dark_wrong": "Falsch ausgerichtet"
+    },
+    "references": {
+      "eyebrow": "Referenzen",
+      "title": "Die Städte, in denen unser Licht leuchtet.",
+      "lead": "Decoiz-Masten in kommunalen, gewerblichen und Auslandsprojekten.",
+      "munis_title": "Öffentliche Referenzen",
+      "munis": [
+        "Großstadtgemeinde Istanbul",
+        "Großstadtgemeinde Erzurum",
+        "Gemeinde Giresun",
+        "Großstadtgemeinde Malatya",
+        "Gemeinde Sivas",
+        "Großstadtgemeinde Trabzon"
+      ],
+      "export_title": "Lieferungen in 18 Länder",
+      "export_lead": "Versandmanifest: Exportländer, die wir von Kahramankazan / Ankara aus beliefern."
+    },
+    "contact": {
+      "eyebrow": "Kontakt",
+      "title": "Sprechen wir in der Fabrik.",
+      "lead": "Erreichen Sie unsere Vertriebs-, Export- und Supportteams direkt.",
+      "address_label": "Adresse",
+      "address": "Saray Mahallesi 688. Cadde No: 6/A, Kahramankazan / Ankara, Türkei",
+      "lines": [
+        {
+          "l": "Zentrale",
+          "v": "+90 850 305 0 329"
+        },
+        {
+          "l": "WhatsApp",
+          "v": "+90 532 489 44 21"
+        },
+        {
+          "l": "Allgemein",
+          "v": "info@decoiz.com.tr"
+        },
+        {
+          "l": "Marketing",
+          "v": "pazarlama@decoiz.com.tr"
+        },
+        {
+          "l": "Export",
+          "v": "export@decoiz.com.tr"
+        },
+        {
+          "l": "Personal",
+          "v": "ik@decoiz.com.tr"
+        }
+      ],
+      "form_title": "Nachricht hinterlassen",
+      "form_submit": "Nachricht senden"
+    },
+    "quote": {
+      "eyebrow": "Angebot",
+      "title": "Erzählen Sie uns von Ihrem Projekt.",
+      "lead": "Nennen Sie Produktcode, Menge und Lieferort. Unser Vertrieb antwortet am selben Werktag. Exportanfragen gehen an unser Exportteam.",
+      "form_title": "Angebotsanfrage",
+      "form_submit": "Angebotsanfrage senden",
+      "direct_title": "Direkt erreichen",
+      "direct_export": "Export: export@decoiz.com.tr"
+    },
+    "careers": {
+      "eyebrow": "Unternehmen",
+      "title": "Lassen Sie uns gemeinsam Licht produzieren.",
+      "lead": "Arbeiten Sie in unterschiedlichen Teams, von der Produktion bis zum Export, in unserer Fabrik in Kahramankazan.",
+      "depts_title": "Abteilungen",
+      "depts": [
+        "Produktion / Fabrik",
+        "Export",
+        "Buchhaltung",
+        "Logistik",
+        "Praktikum"
+      ],
+      "cv_note": "Ihren Lebenslauf können Sie auch an ik@decoiz.com.tr senden.",
+      "form_title": "Bewerbungsformular",
+      "form_submit": "Bewerben"
+    },
+    "products": {
+      "eyebrow": "Produkte",
+      "title": "Katalog · 121 Modelle",
+      "lead": "Filtern Sie nach Produktfamilie und fügen Sie Modelle von der Produktseite zu Ihrer Angebotsliste hinzu."
+    },
+    "blog": {
+      "eyebrow": "Wissenszentrum",
+      "title": "Was Sie bei der Wahl von Masten wissen sollten.",
+      "lead": "Kurze Leitfäden zu technischen Spezifikationen, Wartung und intelligenter Beleuchtung.",
+      "note": "Diese Artikel sind derzeit nur auf Türkisch veröffentlicht; Übersetzungen folgen."
+    },
+    "entry": {
+      "eyebrow": "Weltmarke · 18 Exportländer",
+      "title": "Die neue Form des Lichts.",
+      "lead": "Wählen Sie auf der Karte ein Land. Die Website öffnet sich in dessen Sprache.",
+      "intro": "Die Lampen leuchten auf",
+      "list_title": "Oder wählen Sie Ihre Sprache aus der Liste"
+    },
+    "kvkk": {
+      "eyebrow": "Rechtliches",
+      "title": "Datenschutzhinweis (KVKK)",
+      "lead": "Unsere Richtlinie zur Verarbeitung personenbezogener Daten nach dem türkischen Datenschutzgesetz (KVKK).",
+      "note": "Rechtlich verbindlich ist die türkische Fassung. Eine offizielle deutsche Fassung veröffentlicht die Website nicht; der Text wird deshalb auf Türkisch angezeigt."
+    },
+    "export": {
+      "eyebrow": "Export",
+      "title": "Lichtmasten für {country}",
+      "lead": "Aus unserer Fabrik in Kahramankazan liefern wir dekorative, TEDAŞ-Typ-, Park- und Straßenlichtmasten nach {country}.",
+      "body": [
+        "Für Projektangebote, technische Spezifikationen und Versandpläne wenden Sie sich direkt an unser Exportteam. Produktcode, Menge und Lieferort genügen.",
+        "Jeder Mast wird vor dem Versand auf Schichtdicke, Maßhaltigkeit und Lichtfunktion geprüft. Aktuelle Zertifikatskopien stellen wir auf Anfrage bereit."
+      ],
+      "region_label": "Region",
+      "cta": "Exportanfrage senden"
+    }
+  }
+}

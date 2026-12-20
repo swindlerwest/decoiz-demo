@@ -1,0 +1,535 @@
+{
+  "lang": "en",
+  "name": "English",
+  "locale": "en-GB",
+  "dir": "ltr",
+  "site_title": "Decoiz · Decorative lighting poles",
+  "site_description": "Decorative, TEDAŞ-type, park and street lighting poles made in Kahramankazan, Ankara. Exporting to 18 countries.",
+  "ui": {
+    "skip": "Skip to content",
+    "nav": {
+      "products": "Products",
+      "corporate": "Corporate",
+      "about": "About us",
+      "vision": "Vision and mission",
+      "production": "Production",
+      "certificates": "Quality certificates",
+      "sustainability": "Sustainability",
+      "careers": "Careers",
+      "references": "References",
+      "blog": "Knowledge centre",
+      "contact": "Contact",
+      "quote": "Request a quote",
+      "language": "Language",
+      "menu": "Menu"
+    },
+    "cta": {
+      "quote": "Request a quote",
+      "products": "Explore products",
+      "whatsapp": "Message us on WhatsApp",
+      "contact": "Contact",
+      "back": "All products",
+      "pdf": "View certificate (PDF)",
+      "add": "Add to quote list",
+      "added": "In your quote list",
+      "remove": "Remove from list",
+      "send": "Send",
+      "start": "Enter the site",
+      "all": "All",
+      "read": "Read the article"
+    },
+    "map": {
+      "title": "World map",
+      "hint": "Click a country to open the site in its language.",
+      "legend_export": "Export country",
+      "legend_full": "Full language support",
+      "legend_pending": "Translation in preparation (opens in English)",
+      "choose": "Choose a language",
+      "pending_note": "A full translation for this country's language is not ready yet. The site opens in English.",
+      "origin": "Origin: Kahramankazan / Ankara",
+      "regions_word": "regions",
+      "from": "Origin",
+      "from_place": "Kahramankazan / Ankara",
+      "dest": "Destination",
+      "region": "Region",
+      "distance": "Straight-line distance",
+      "km": "km",
+      "drag": "Drag to turn the globe, then click a country to open the site in its language."
+    },
+    "footer": {
+      "address_label": "Address",
+      "contact_label": "Contact",
+      "quick": "Quick links",
+      "rights": "© Decoiz · Presentation version",
+      "demo": "Design proposal · This is a demo prepared for Decoiz, not the company's official website."
+    },
+    "product": {
+      "specs": "Technical specifications",
+      "related": "More from this family",
+      "family": "Product family",
+      "code": "Model code",
+      "count": "models",
+      "quote_title": "Your quote list",
+      "quote_empty": "Your quote list is empty. Add models from the product pages.",
+      "quote_goto": "Go to the quote form",
+      "quote_count": "models selected"
+    },
+    "form": {
+      "name": "Full name",
+      "company": "Company",
+      "email": "Email",
+      "phone": "Phone",
+      "code": "Product code (optional)",
+      "qty": "Quantity (optional)",
+      "place": "Delivery place (city / country)",
+      "note": "Project note (optional)",
+      "topic": "Topic",
+      "topic_options": [
+        "Sales",
+        "Export",
+        "Feedback / complaint",
+        "Other"
+      ],
+      "kvkk": "I have read the privacy notice and agree that my details may be processed to respond to my request.",
+      "demo": "Form submission is not connected in this presentation version. Nothing was saved."
+    },
+    "slider": {
+      "pause": "Pause slideshow",
+      "play": "Play slideshow"
+    }
+  },
+  "home": {
+    "eyebrow": "Decorative lighting poles · Ankara",
+    "title": "The new shape of light.",
+    "lead": "At our factory in Kahramankazan we design, galvanise and ship decorative, TEDAŞ-type, park and street lighting poles to 18 countries.",
+    "stats": [
+      {
+        "v": "130,000",
+        "l": "Annual luminaire capacity"
+      },
+      {
+        "v": "5,000 m²",
+        "l": "Indoor production area"
+      },
+      {
+        "v": "18",
+        "l": "Export countries"
+      },
+      {
+        "v": "121",
+        "l": "Catalogue models"
+      }
+    ],
+    "families_title": "Four main product families",
+    "featured_title": "Featured poles",
+    "world_title": "From one factory to the world",
+    "world_lead": "The glowing points on the map are the countries we export to. Choose one and we will open the site in its language.",
+    "process_title": "A pole in six steps",
+    "certs_title": "Light made to standard",
+    "refs_title": "Cities trust us",
+    "export_title": "Poles lit in 18 countries",
+    "blog_title": "Knowledge centre",
+    "cta_title": "Let's light up your project together.",
+    "cta_text": "Leave the product code, quantity and project location. We will reply on the same working day.",
+    "elev_label": "Elevation · true to scale",
+    "elev_person": "Person · 1.75 m",
+    "elev_unit": "m",
+    "elev_hint": "Point at a pole",
+    "plate_label": "Manufacturer plate · Kahramankazan / Ankara"
+  },
+  "families": {
+    "Dekoratif Tasarım Direkler": {
+      "id": "dekoratif",
+      "label": "Decorative design",
+      "text": "Poles with laser-cut patterns, logo panels and custom arm shapes for squares, boulevards and city gateways."
+    },
+    "Tedaş Tip Onaylı Direkler": {
+      "id": "tedas",
+      "label": "TEDAŞ type",
+      "text": "Sidewalk and road poles that comply with the TEDAŞ technical specification and are ready for tender files."
+    },
+    "Yol ve Refüj Direkleri": {
+      "id": "yol",
+      "label": "Road and median",
+      "text": "Tall, durable poles for medians, wide roads and junctions."
+    },
+    "Irak Tip Direkler": {
+      "id": "irak",
+      "label": "Iraq type",
+      "text": "Pole models produced for Iraq-type lighting projects."
+    },
+    "Park ve Bahçe Direkleri": {
+      "id": "park",
+      "label": "Park and garden",
+      "text": "Elegant, lightweight poles for footpaths, parks and estates."
+    },
+    "Alüminyum Profil Direkler": {
+      "id": "aluminyum",
+      "label": "Aluminium profile",
+      "text": "Lightweight, corrosion-resistant poles made from 6063TS aluminium profile."
+    },
+    "Bolard ve Aydınlatmalı Bank": {
+      "id": "bolard",
+      "label": "Bollards and benches",
+      "text": "Illuminated bollards and benches for pedestrian areas."
+    }
+  },
+  "pages": {
+    "about": {
+      "eyebrow": "Corporate",
+      "title": "Synonymous with aesthetics and quality in lighting.",
+      "lead": "Decorative lighting poles, road lighting systems and park and garden solutions: from design to dispatch in one factory.",
+      "about_title": "Who we are",
+      "about_body": [
+        "Decoiz is one of Turkey's largest lighting pole manufacturers, measured by exports and employment.",
+        "From our 5,000 m² indoor facility, with 150 staff, we produce 130,000 luminaire units a year and export to 18 countries.",
+        "Our decorative poles, road and street lighting systems and park and garden solutions meet the varied needs of our customers, and our energy-efficient technologies support energy saving."
+      ],
+      "manager": {
+        "name": "Adnan Otuzoğlu",
+        "role": "General Manager"
+      },
+      "facts": [
+        {
+          "v": "5,000 m²",
+          "l": "Indoor production area"
+        },
+        {
+          "v": "150",
+          "l": "Expert team"
+        },
+        {
+          "v": "130,000",
+          "l": "Annual luminaire capacity"
+        },
+        {
+          "v": "18",
+          "l": "Export countries"
+        }
+      ],
+      "groups_title": "Our group companies",
+      "groups_lead": "We maintain our international presence through our group companies.",
+      "groups": [
+        {
+          "t": "Decoiz Foreign Trade",
+          "x": "Export of Decoiz products and international trade operations."
+        },
+        {
+          "t": "ADKO Defence",
+          "x": "International marketing and export brand for the lighting and defence industries (Defense Industry Lighting Marketing)."
+        }
+      ]
+    },
+    "vision": {
+      "eyebrow": "Corporate",
+      "title": "The night signature of cities.",
+      "lead": "We see lighting not just as light, but as the identity of a city.",
+      "vision_label": "Our vision",
+      "vision": "To be the first-choice decorative lighting pole brand that defines the night silhouette of cities in Turkey and in every country we export to, through design, quality and long service life.",
+      "mission_label": "Our mission",
+      "mission": "To deliver aesthetic, safe lighting poles that meet specifications to municipalities, contractors and designers, on time, with measurable quality and sustainable production.",
+      "values_title": "Four principles",
+      "values": [
+        {
+          "t": "Quality",
+          "x": "We build every pole on standards, measurement and testing. Quality is not a check at the end; it is the production itself."
+        },
+        {
+          "t": "Design",
+          "x": "We see a lighting pole as the silhouette of a city and design aesthetics together with function."
+        },
+        {
+          "t": "Trust",
+          "x": "We keep to the deadlines, specifications and measurements we promise, and we build long-term relationships."
+        },
+        {
+          "t": "Responsibility",
+          "x": "We take responsibility towards the environment, our colleagues and the cities where our poles light the streets."
+        }
+      ]
+    },
+    "production": {
+      "eyebrow": "Production",
+      "title": "From cutting to light.",
+      "lead": "Design, cutting, welding, galvanising, painting and testing: every pole is made under one roof at our Kahramankazan factory.",
+      "facts": [
+        {
+          "l": "Indoor production area",
+          "v": "5,000 m²"
+        },
+        {
+          "l": "Team",
+          "v": "150 people"
+        },
+        {
+          "l": "Annual capacity",
+          "v": "130,000 luminaires"
+        },
+        {
+          "l": "Materials",
+          "v": "ST37 steel · 6063 aluminium"
+        },
+        {
+          "l": "Finish",
+          "v": "Hot-dip galvanising + powder coating"
+        },
+        {
+          "l": "Location",
+          "v": "Kahramankazan / Ankara"
+        }
+      ],
+      "steps_title": "A pole in six steps",
+      "steps": [
+        {
+          "t": "Design and engineering",
+          "x": "The pole shape, height and bracket span are set according to the urban fabric, road class and lighting calculation."
+        },
+        {
+          "t": "Cutting and bending",
+          "x": "ST37 steel tube, box sections and 6063 aluminium profiles are cut and bent on laser and CNC lines."
+        },
+        {
+          "t": "Welding and assembly",
+          "x": "Shafts, arms and decorative panels are joined in jigs; base and connection details are checked to measure."
+        },
+        {
+          "t": "Hot-dip galvanising",
+          "x": "Zinc coating to EN ISO 1461 and ASTM A123 is applied for corrosion protection."
+        },
+        {
+          "t": "Electrostatic painting",
+          "x": "Powder coating in RAL 9006, 7016, 1003, 9005 or a custom colour; logo panels are prepared with LED lighting."
+        },
+        {
+          "t": "Quality control and dispatch",
+          "x": "Poles are measured, checked for coating thickness and light-tested, then packed and shipped across Turkey and to 18 countries."
+        }
+      ]
+    },
+    "certificates": {
+      "eyebrow": "Corporate",
+      "title": "Light made to standard.",
+      "lead": "Our quality, environmental, health and safety and product certificates. Current PDF copies are shared on request.",
+      "items": [
+        {
+          "id": "iso9001",
+          "t": "Quality management system",
+          "x": "Design, manufacture and sale of aluminium and steel park, garden and street lighting poles."
+        },
+        {
+          "id": "iso14001",
+          "t": "Environmental management system",
+          "x": "Monitoring of production's environmental impact, waste separation and efficient use of resources."
+        },
+        {
+          "id": "iso45001",
+          "t": "Occupational health and safety",
+          "x": "Risk assessment, training and preventive action management on cutting, welding and painting lines."
+        },
+        {
+          "id": "en3834",
+          "t": "Welding quality",
+          "x": "Quality requirements for fusion welding of metallic materials: welded steel structural products."
+        },
+        {
+          "id": "en40-5",
+          "t": "Steel lighting poles",
+          "x": "Declaration of performance under the Construction Products Regulation (305/2011/EU), CE."
+        },
+        {
+          "id": "en40-6",
+          "t": "Aluminium lighting poles",
+          "x": "Declaration of performance under the Construction Products Regulation (305/2011/EU), CE."
+        },
+        {
+          "id": "tse",
+          "t": "Criteria conformity certificate",
+          "x": "Paint-coated tube profile decorative lighting poles; single, double, triple and four-way types."
+        },
+        {
+          "id": "iso1461",
+          "t": "Hot-dip galvanising",
+          "x": "Long-life zinc coating against corrosion on steel bodies; compatible with ASTM A123."
+        },
+        {
+          "id": "tedas",
+          "t": "Specification compliance",
+          "x": "TEDAŞ-type poles manufactured in line with the Turkish Electricity Distribution Co. (TEDAŞ) technical specification."
+        }
+      ],
+      "no_label": "Certificate no",
+      "body_label": "Issued by",
+      "valid_label": "Valid until",
+      "request_title": "Current certificates for your tender file",
+      "request_text": "We share current copies of certificates, test reports and galvanising thickness measurements for your tender and qualification files.",
+      "request_cta": "Request certificates"
+    },
+    "sustainability": {
+      "eyebrow": "Corporate",
+      "title": "Long-lasting products, light where it belongs.",
+      "lead": "We apply sustainability in our material choices, our coating, the way we direct light and our working conditions, not only in a report.",
+      "pillars": [
+        {
+          "t": "Environment",
+          "tag": "ISO 14001",
+          "x": [
+            "Hot-dip galvanising protects against corrosion for a long life: less maintenance, fewer replacements.",
+            "Steel and aluminium are recyclable; production waste is separated and sent for recovery.",
+            "Electrostatic powder coating contains no solvents; excess powder is collected and reused."
+          ]
+        },
+        {
+          "t": "Energy and light pollution",
+          "tag": "EN 13201",
+          "x": [
+            "Bodies compatible with LED luminaires; even lighting with fewer poles through the right height and spacing.",
+            "With downward-facing luminaires and the right bracket span, we reduce light escaping into the sky.",
+            "We offer a preliminary lighting calculation for projects to avoid installing more light than needed."
+          ]
+        },
+        {
+          "t": "Occupational health and safety",
+          "tag": "ISO 45001",
+          "x": [
+            "Risk assessment and regular training on cutting, welding and galvanising lines.",
+            "Personal protective equipment and machine guards are standard on every line.",
+            "Near-miss reports are recorded and turned into preventive actions."
+          ]
+        },
+        {
+          "t": "Quality and traceability",
+          "tag": "ISO 9001",
+          "x": [
+            "Every product code can be traced through material, coating and paint records.",
+            "Galvanising thickness and dimensional checks are reported before dispatch.",
+            "Spare parts and bracket-to-luminaire compatibility are kept for many years."
+          ]
+        },
+        {
+          "t": "Community",
+          "tag": "Kahramankazan",
+          "x": [
+            "We contribute to local employment with our team of 150 in Kahramankazan.",
+            "We offer placements to vocational school and university students within production.",
+            "We make products that make city parks and roads safer."
+          ]
+        }
+      ],
+      "dark_title": "A night worth protecting.",
+      "dark_text": "Light falls only where it is needed. With the right height, spacing and downward-facing luminaires, the sky stays dark and glare and energy waste are reduced.",
+      "dark_correct": "Correctly directed",
+      "dark_wrong": "Wrongly directed"
+    },
+    "references": {
+      "eyebrow": "References",
+      "title": "The cities where our light is on.",
+      "lead": "Decoiz poles in municipal, contractor and overseas projects.",
+      "munis_title": "Public-sector references",
+      "munis": [
+        "Istanbul Metropolitan Municipality",
+        "Erzurum Metropolitan Municipality",
+        "Giresun Municipality",
+        "Malatya Metropolitan Municipality",
+        "Sivas Municipality",
+        "Trabzon Metropolitan Municipality"
+      ],
+      "export_title": "Shipments to 18 countries",
+      "export_lead": "Shipment manifest: export countries served from Kahramankazan / Ankara."
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Let's talk at the factory.",
+      "lead": "Reach our sales, export and support teams directly.",
+      "address_label": "Address",
+      "address": "Saray Mahallesi 688. Cadde No: 6/A, Kahramankazan / Ankara, Türkiye",
+      "lines": [
+        {
+          "l": "Switchboard",
+          "v": "+90 850 305 0 329"
+        },
+        {
+          "l": "WhatsApp",
+          "v": "+90 532 489 44 21"
+        },
+        {
+          "l": "General",
+          "v": "info@decoiz.com.tr"
+        },
+        {
+          "l": "Marketing",
+          "v": "pazarlama@decoiz.com.tr"
+        },
+        {
+          "l": "Export",
+          "v": "export@decoiz.com.tr"
+        },
+        {
+          "l": "Human resources",
+          "v": "ik@decoiz.com.tr"
+        }
+      ],
+      "form_title": "Leave a message",
+      "form_submit": "Send message"
+    },
+    "quote": {
+      "eyebrow": "Quote",
+      "title": "Tell us about your project.",
+      "lead": "Leave the product code, quantity and delivery place. Our sales team will reply on the same working day. Export requests go to our export team.",
+      "form_title": "Quote request",
+      "form_submit": "Send quote request",
+      "direct_title": "Reach us directly",
+      "direct_export": "Export: export@decoiz.com.tr"
+    },
+    "careers": {
+      "eyebrow": "Corporate",
+      "title": "Let's produce light together.",
+      "lead": "Work across teams from production to export at our Kahramankazan factory.",
+      "depts_title": "Departments",
+      "depts": [
+        "Production / factory",
+        "Export",
+        "Accounting",
+        "Logistics",
+        "Internship"
+      ],
+      "cv_note": "You can also send your CV to ik@decoiz.com.tr.",
+      "form_title": "Application form",
+      "form_submit": "Apply"
+    },
+    "products": {
+      "eyebrow": "Products",
+      "title": "Catalogue · 121 models",
+      "lead": "Filter by product family and add models to your quote list from the product page."
+    },
+    "blog": {
+      "eyebrow": "Knowledge centre",
+      "title": "What you need to know when choosing poles.",
+      "lead": "Short guides on technical specifications, maintenance and smart lighting.",
+      "note": ""
+    },
+    "entry": {
+      "eyebrow": "Global brand · 18 export countries",
+      "title": "The new shape of light.",
+      "lead": "Choose a country on the map and the site opens in that country's language.",
+      "intro": "The lamps are lighting up",
+      "list_title": "Or choose your language from the list"
+    },
+    "kvkk": {
+      "eyebrow": "Legal",
+      "title": "Privacy notice (KVKK)",
+      "lead": "Our personal data processing policy under the Turkish Personal Data Protection Law (KVKK).",
+      "note": ""
+    },
+    "export": {
+      "eyebrow": "Export",
+      "title": "Lighting poles for {country}",
+      "lead": "From our factory in Kahramankazan we ship decorative, TEDAŞ-type, park and street lighting poles to {country}.",
+      "body": [
+        "For project quotations, technical specifications and shipping plans, contact our export team directly. Sharing the product code, quantity and delivery city is enough.",
+        "Every pole passes coating-thickness measurement, dimensional checks and a light test before dispatch. Current copies of the certificates are shared on request."
+      ],
+      "region_label": "Region",
+      "cta": "Send an export request"
+    }
+  }
+}

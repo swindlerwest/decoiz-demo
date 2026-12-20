@@ -1,0 +1,535 @@
+{
+  "lang": "tr",
+  "name": "Türkçe",
+  "locale": "tr-TR",
+  "dir": "ltr",
+  "site_title": "Decoiz · Dekoratif aydınlatma direkleri",
+  "site_description": "Kahramankazan / Ankara'da üretilen dekoratif, TEDAŞ tip, park-bahçe ve yol aydınlatma direkleri. 18 ülkeye ihracat.",
+  "ui": {
+    "skip": "İçeriğe geç",
+    "nav": {
+      "products": "Ürünler",
+      "corporate": "Kurumsal",
+      "about": "Hakkımızda",
+      "vision": "Vizyon ve misyon",
+      "production": "Üretim",
+      "certificates": "Kalite belgeleri",
+      "sustainability": "Sürdürülebilirlik",
+      "careers": "Kariyer",
+      "references": "Referanslar",
+      "blog": "Bilgi merkezi",
+      "contact": "İletişim",
+      "quote": "Teklif al",
+      "language": "Dil",
+      "menu": "Menü"
+    },
+    "cta": {
+      "quote": "Teklif alın",
+      "products": "Ürünleri inceleyin",
+      "whatsapp": "WhatsApp ile yazın",
+      "contact": "İletişim",
+      "back": "Tüm ürünler",
+      "pdf": "Belgeyi görüntüle (PDF)",
+      "add": "Teklif listesine ekle",
+      "added": "Teklif listesinde",
+      "remove": "Listeden çıkar",
+      "send": "Gönder",
+      "start": "Siteye geç",
+      "all": "Tümü",
+      "read": "Makaleyi oku"
+    },
+    "map": {
+      "title": "Dünya haritası",
+      "hint": "Bir ülkeye tıklayın; siteyi o ülkenin dilinde açalım.",
+      "legend_export": "İhracat ülkesi",
+      "legend_full": "Tam dil desteği",
+      "legend_pending": "Çeviri hazırlanıyor (İngilizce açılır)",
+      "choose": "Dil seçin",
+      "pending_note": "Bu ülkenin dili için tam çeviri henüz hazır değil. Site İngilizce açılır.",
+      "origin": "Çıkış: Kahramankazan / Ankara",
+      "regions_word": "bölge",
+      "from": "Çıkış",
+      "from_place": "Kahramankazan / Ankara",
+      "dest": "Varış",
+      "region": "Bölge",
+      "distance": "Kuş uçuşu",
+      "km": "km",
+      "drag": "Küreyi sürükleyerek çevirin; bir ülkeye tıklayın, siteyi o dilde açalım."
+    },
+    "footer": {
+      "address_label": "Adres",
+      "contact_label": "İletişim",
+      "quick": "Hızlı erişim",
+      "rights": "© Decoiz · Tanıtım sürümü",
+      "demo": "Tasarım önerisi · Bu site Decoiz için hazırlanmış bir demodur, şirketin resmî sitesi değildir."
+    },
+    "product": {
+      "specs": "Teknik özellikler",
+      "related": "Aynı aileden modeller",
+      "family": "Ürün ailesi",
+      "code": "Model kodu",
+      "count": "model",
+      "quote_title": "Teklif listeniz",
+      "quote_empty": "Teklif listeniz boş. Ürün sayfalarından model ekleyin.",
+      "quote_goto": "Teklif formuna git",
+      "quote_count": "model seçildi"
+    },
+    "form": {
+      "name": "Ad soyad",
+      "company": "Kurum / firma",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "code": "Ürün kodu (isteğe bağlı)",
+      "qty": "Adet (isteğe bağlı)",
+      "place": "Teslim yeri (il / ülke)",
+      "note": "Proje notu (isteğe bağlı)",
+      "topic": "Konu",
+      "topic_options": [
+        "Satış",
+        "İhracat",
+        "Dilek / öneri / şikayet",
+        "Diğer"
+      ],
+      "kvkk": "KVKK aydınlatma metnini okudum; talebime dönüş yapılması için bilgilerimin işlenmesini kabul ediyorum.",
+      "demo": "Bu tanıtım sürümünde form gönderimi bağlı değil. Bilgiler kaydedilmedi."
+    },
+    "slider": {
+      "pause": "Gösterimi durdur",
+      "play": "Gösterimi başlat"
+    }
+  },
+  "home": {
+    "eyebrow": "Dekoratif aydınlatma direkleri · Ankara",
+    "title": "Işığın yeni şekli.",
+    "lead": "Kahramankazan'daki fabrikamızda dekoratif, TEDAŞ tip, park-bahçe ve yol aydınlatma direkleri tasarlanır, galvanizlenir ve 18 ülkeye gönderilir.",
+    "stats": [
+      {
+        "v": "130.000",
+        "l": "Yıllık armatür kapasitesi"
+      },
+      {
+        "v": "5.000 m²",
+        "l": "Kapalı üretim alanı"
+      },
+      {
+        "v": "18",
+        "l": "İhracat ülkesi"
+      },
+      {
+        "v": "121",
+        "l": "Katalog modeli"
+      }
+    ],
+    "families_title": "Dört ana ürün ailesi",
+    "featured_title": "Öne çıkan direkler",
+    "world_title": "Tek fabrikadan dünyaya",
+    "world_lead": "Haritadaki yanan noktalar ihracat yaptığımız ülkeler. Bir ülke seçin, siteyi o dilde açalım.",
+    "process_title": "Altı adımda bir direk",
+    "certs_title": "Standartla üretilen ışık",
+    "refs_title": "Kentler bize güveniyor",
+    "export_title": "18 ülkede yanan direkler",
+    "blog_title": "Bilgi merkezi",
+    "cta_title": "Projenizi birlikte aydınlatalım.",
+    "cta_text": "Ürün kodu, adet ve proje yerini bırakın; aynı iş günü dönüş yapalım.",
+    "elev_label": "Görünüş · gerçek oranlarla",
+    "elev_person": "İnsan · 1,75 m",
+    "elev_unit": "m",
+    "elev_hint": "Bir direğin üzerine gelin",
+    "plate_label": "Üretici künyesi · Kahramankazan / Ankara"
+  },
+  "families": {
+    "Dekoratif Tasarım Direkler": {
+      "id": "dekoratif",
+      "label": "Dekoratif tasarım",
+      "text": "Meydan, bulvar ve kent kimliği için lazer kesim desenli, logo panelli ve özel kol formlu direkler."
+    },
+    "Tedaş Tip Onaylı Direkler": {
+      "id": "tedas",
+      "label": "TEDAŞ tip",
+      "text": "TEDAŞ teknik şartnamesine uygun, şartnameye hazır kaldırım ve yol direkleri."
+    },
+    "Yol ve Refüj Direkleri": {
+      "id": "yol",
+      "label": "Yol ve refüj",
+      "text": "Refüj, geniş yol ve kavşaklar için yüksek ve dayanıklı direkler."
+    },
+    "Irak Tip Direkler": {
+      "id": "irak",
+      "label": "Irak tipi",
+      "text": "Irak tipi projeler için üretilen direk modelleri."
+    },
+    "Park ve Bahçe Direkleri": {
+      "id": "park",
+      "label": "Park ve bahçe",
+      "text": "Yaya yolları, parklar ve siteler için zarif, hafif direkler."
+    },
+    "Alüminyum Profil Direkler": {
+      "id": "aluminyum",
+      "label": "Alüminyum profil",
+      "text": "6063TS alüminyum profilden hafif ve korozyona dayanıklı direkler."
+    },
+    "Bolard ve Aydınlatmalı Bank": {
+      "id": "bolard",
+      "label": "Bolard ve bank",
+      "text": "Yaya alanları için aydınlatmalı bolard ve banklar."
+    }
+  },
+  "pages": {
+    "about": {
+      "eyebrow": "Kurumsal",
+      "title": "Aydınlatmada estetik ve kalitenin adı.",
+      "lead": "Dekoratif aydınlatma direkleri, yol aydınlatma sistemleri ve park-bahçe çözümleri: tasarımdan sevkiyata tek fabrikada.",
+      "about_title": "Biz kimiz",
+      "about_body": [
+        "Decoiz, ihracat ve istihdam rakamlarıyla Türkiye'nin büyük aydınlatma direği üreticilerinden biridir.",
+        "5.000 m² kapalı alana sahip tesisinde 150 çalışanla yılda 130.000 aydınlatma armatürü üretir ve 18 ülkeye ihracat yapar.",
+        "Dekoratif direkler, yol ve cadde aydınlatma sistemleri ile park ve bahçe çözümleriyle müşterilerinin farklı ihtiyaçlarına yanıt verir; çevre dostu teknolojilerle enerji tasarrufunu destekler."
+      ],
+      "manager": {
+        "name": "Adnan Otuzoğlu",
+        "role": "Genel Müdür"
+      },
+      "facts": [
+        {
+          "v": "5.000 m²",
+          "l": "Kapalı üretim alanı"
+        },
+        {
+          "v": "150",
+          "l": "Uzman ekip"
+        },
+        {
+          "v": "130.000",
+          "l": "Yıllık armatür kapasitesi"
+        },
+        {
+          "v": "18",
+          "l": "İhracat ülkesi"
+        }
+      ],
+      "groups_title": "Grup firmalarımız",
+      "groups_lead": "Uluslararası pazarlardaki varlığımızı grup firmalarımız aracılığıyla sürdürürüz.",
+      "groups": [
+        {
+          "t": "Decoiz Dış Ticaret",
+          "x": "Decoiz ürünlerinin ihracatı ve uluslararası ticaret operasyonları."
+        },
+        {
+          "t": "ADKO Savunma",
+          "x": "Aydınlatma ve savunma sanayiine yönelik uluslararası pazarlama ve ihracat markası (Defense Industry Lighting Marketing)."
+        }
+      ]
+    },
+    "vision": {
+      "eyebrow": "Kurumsal",
+      "title": "Kentlerin gece imzası.",
+      "lead": "Aydınlatmayı yalnızca ışık değil, kentin kimliği olarak görüyoruz.",
+      "vision_label": "Vizyonumuz",
+      "vision": "Tasarımı, kalitesi ve uzun ömrüyle Türkiye'de ve ihracat yaptığımız ülkelerde kentlerin gece siluetini belirleyen, ilk akla gelen dekoratif aydınlatma direği markası olmak.",
+      "mission_label": "Misyonumuz",
+      "mission": "Belediyelere, müteahhitlere ve tasarımcılara; şartnameye uygun, estetik ve güvenli aydınlatma direklerini zamanında, ölçülebilir kalitede ve sürdürülebilir üretimle sunmak.",
+      "values_title": "Dört ilke",
+      "values": [
+        {
+          "t": "Kalite",
+          "x": "Her direği standarda, ölçüye ve teste dayanarak üretiriz; kalite bir kontrol adımı değil, üretimin kendisidir."
+        },
+        {
+          "t": "Tasarım",
+          "x": "Aydınlatma direğini kentin silueti olarak görür, estetiği işlevle birlikte tasarlarız."
+        },
+        {
+          "t": "Güven",
+          "x": "Söz verdiğimiz termine, şartnameye ve ölçüye sadık kalırız; ilişkilerimizi uzun vadeli kurarız."
+        },
+        {
+          "t": "Sorumluluk",
+          "x": "Çevreye, çalışma arkadaşlarımıza ve ürünlerimizin yandığı kentlere karşı sorumluluk taşırız."
+        }
+      ]
+    },
+    "production": {
+      "eyebrow": "Üretim",
+      "title": "Kesimden ışığa.",
+      "lead": "Tasarım, kesim, kaynak, galvaniz, boya ve test: her direk Kahramankazan'daki fabrikamızda tek çatı altında üretilir.",
+      "facts": [
+        {
+          "l": "Kapalı üretim alanı",
+          "v": "5.000 m²"
+        },
+        {
+          "l": "Ekip",
+          "v": "150 kişi"
+        },
+        {
+          "l": "Yıllık kapasite",
+          "v": "130.000 armatür"
+        },
+        {
+          "l": "Malzeme",
+          "v": "ST37 çelik · 6063 alüminyum"
+        },
+        {
+          "l": "Kaplama",
+          "v": "Sıcak daldırma galvaniz + toz boya"
+        },
+        {
+          "l": "Konum",
+          "v": "Kahramankazan / Ankara"
+        }
+      ],
+      "steps_title": "Altı adımda bir direk",
+      "steps": [
+        {
+          "t": "Tasarım ve proje",
+          "x": "Kentin dokusuna, yol sınıfına ve aydınlatma hesabına göre direk formu, boyu ve konsol açıklığı belirlenir."
+        },
+        {
+          "t": "Kesim ve büküm",
+          "x": "ST37 çelik boru, kutu profil ve 6063 alüminyum profiller lazer ve CNC hatlarında kesilir ve bükülür."
+        },
+        {
+          "t": "Kaynak ve montaj",
+          "x": "Gövde, kol ve dekoratif paneller fikstürlerde birleştirilir; kaide ve bağlantı detayları ölçüyle kontrol edilir."
+        },
+        {
+          "t": "Sıcak daldırma galvaniz",
+          "x": "Korozyona karşı EN ISO 1461 ve ASTM A123 standardında çinko kaplama uygulanır."
+        },
+        {
+          "t": "Elektrostatik boya",
+          "x": "RAL 9006, 7016, 1003, 9005 veya projeye özel renkte toz boya; logo panelleri LED'li olarak hazırlanır."
+        },
+        {
+          "t": "Kalite kontrol ve sevkiyat",
+          "x": "Ölçü, kaplama kalınlığı ve ışık testi yapılan direkler paketlenir; Türkiye'nin her yerine ve 18 ülkeye sevk edilir."
+        }
+      ]
+    },
+    "certificates": {
+      "eyebrow": "Kurumsal",
+      "title": "Standartla üretilen ışık.",
+      "lead": "Kalite, çevre, iş güvenliği ve ürün belgelerimiz. Belgelerin güncel PDF kopyalarını talep üzerine paylaşıyoruz.",
+      "items": [
+        {
+          "id": "iso9001",
+          "t": "Kalite yönetim sistemi",
+          "x": "Alüminyum ve çelik park, bahçe ve çevre aydınlatma direklerinin tasarımı, imalatı ve satışı."
+        },
+        {
+          "id": "iso14001",
+          "t": "Çevre yönetim sistemi",
+          "x": "Üretimin çevresel etkilerinin izlenmesi; atıkların ayrıştırılması ve kaynakların verimli kullanılması."
+        },
+        {
+          "id": "iso45001",
+          "t": "İş sağlığı ve güvenliği",
+          "x": "Kesim, kaynak ve boya hatlarında risk değerlendirmesi, eğitim ve önleyici aksiyon yönetimi."
+        },
+        {
+          "id": "en3834",
+          "t": "Kaynak kalitesi",
+          "x": "Metalik malzemelerin ergitme kaynağı için kalite şartları: kaynaklı çelik konstrüksiyon ürünleri."
+        },
+        {
+          "id": "en40-5",
+          "t": "Çelik aydınlatma direkleri",
+          "x": "Yapı Malzemeleri Yönetmeliği (305/2011/AB) kapsamında performansın değişmezliği sertifikası (CE)."
+        },
+        {
+          "id": "en40-6",
+          "t": "Alüminyum aydınlatma direkleri",
+          "x": "Yapı Malzemeleri Yönetmeliği (305/2011/AB) kapsamında performansın değişmezliği sertifikası (CE)."
+        },
+        {
+          "id": "tse",
+          "t": "Kriter uygunluk belgesi",
+          "x": "Boya kaplamalı boru profil dekoratif aydınlatma direkleri; tek, çift, üç ve dört yönlü tipler."
+        },
+        {
+          "id": "iso1461",
+          "t": "Sıcak daldırma galvaniz",
+          "x": "Çelik gövdelerde korozyona karşı uzun ömürlü çinko kaplama; ASTM A123 ile uyumlu."
+        },
+        {
+          "id": "tedas",
+          "t": "Şartname uygunluğu",
+          "x": "TEDAŞ tip direklerde Türkiye Elektrik Dağıtım A.Ş. teknik şartnamesine uygun üretim."
+        }
+      ],
+      "no_label": "Belge no",
+      "body_label": "Kuruluş",
+      "valid_label": "Geçerlilik",
+      "request_title": "İhale dosyanız için güncel belgeler",
+      "request_text": "Sertifikaların, test raporlarının ve galvaniz kalınlık ölçümlerinin güncel kopyalarını ihale ve yeterlik dosyalarınız için paylaşıyoruz.",
+      "request_cta": "Belge talep edin"
+    },
+    "sustainability": {
+      "eyebrow": "Kurumsal",
+      "title": "Uzun ömürlü ürün, doğru yere ışık.",
+      "lead": "Sürdürülebilirliği bir rapor başlığı olarak değil; malzeme seçimimizde, kaplamamızda, ışığı yönlendirme biçimimizde ve çalışma koşullarımızda uyguluyoruz.",
+      "pillars": [
+        {
+          "t": "Çevre",
+          "tag": "ISO 14001",
+          "x": [
+            "Sıcak daldırma galvaniz ile korozyona karşı uzun ömür: daha az bakım, daha az değişim.",
+            "Çelik ve alüminyum geri dönüştürülebilir; üretim artıkları ayrıştırılarak geri kazanıma gider.",
+            "Elektrostatik toz boya solvent içermez; fazla toz geri toplanır."
+          ]
+        },
+        {
+          "t": "Enerji ve ışık kirliliği",
+          "tag": "EN 13201",
+          "x": [
+            "LED armatürlerle uyumlu gövdeler; doğru boy ve aralıkla daha az direkle eşit aydınlatma.",
+            "Aşağı yönlenmiş armatür ve doğru konsol açıklığıyla gökyüzüne kaçan ışığı azaltırız.",
+            "Projelere ön aydınlatma hesabı sunarak gereğinden fazla ışık kurulumunu önleriz."
+          ]
+        },
+        {
+          "t": "İş sağlığı ve güvenliği",
+          "tag": "ISO 45001",
+          "x": [
+            "Kesim, kaynak ve galvaniz hatlarında risk değerlendirmesi ve düzenli eğitim.",
+            "Kişisel koruyucu donanım ve makine koruyucuları her hatta standarttır.",
+            "Ramak kala bildirimleri kayıt altına alınır ve önleyici aksiyonlara dönüşür."
+          ]
+        },
+        {
+          "t": "Kalite ve izlenebilirlik",
+          "tag": "ISO 9001",
+          "x": [
+            "Her ürün kodu malzeme, kaplama ve boya kayıtlarıyla izlenebilir.",
+            "Galvaniz kalınlığı ve ölçü kontrolleri sevkiyat öncesi raporlanır.",
+            "Yedek parça ve kol-armatür bağlantı uyumu uzun yıllar korunur."
+          ]
+        },
+        {
+          "t": "Toplum",
+          "tag": "Kahramankazan",
+          "x": [
+            "Kahramankazan'da 150 kişilik ekibimizle yerel istihdama katkı sağlarız.",
+            "Meslek liselerinden ve üniversitelerden stajyerlere üretim içinde yer açarız.",
+            "Kentlerin parklarını ve yollarını daha güvenli hale getiren ürünler üretiriz."
+          ]
+        }
+      ],
+      "dark_title": "Korunmaya değer bir gece.",
+      "dark_text": "Işık yalnızca gereken yere düşer. Doğru boy, aralık ve aşağı bakan armatürle gökyüzü karanlık kalır; göz kamaşması ve enerji kaybı azalır.",
+      "dark_correct": "Doğru yönlendirilmiş",
+      "dark_wrong": "Yanlış yönlendirilmiş"
+    },
+    "references": {
+      "eyebrow": "Referanslar",
+      "title": "Işığımızın yandığı şehirler.",
+      "lead": "Belediyeler, müteahhitler ve yurt dışı projelerinde Decoiz direkleri.",
+      "munis_title": "Kamu referanslarımız",
+      "munis": [
+        "İstanbul Büyükşehir Belediyesi",
+        "Erzurum Büyükşehir Belediyesi",
+        "Giresun Belediyesi",
+        "Malatya Büyükşehir Belediyesi",
+        "Sivas Belediyesi",
+        "Trabzon Büyükşehir Belediyesi"
+      ],
+      "export_title": "18 ülkeye sevkiyat",
+      "export_lead": "Sevkiyat manifestosu: Kahramankazan / Ankara çıkışlı ihracat ülkeleri."
+    },
+    "contact": {
+      "eyebrow": "İletişim",
+      "title": "Fabrikada görüşelim.",
+      "lead": "Satış, ihracat ve destek ekiplerimize doğrudan ulaşın.",
+      "address_label": "Adres",
+      "address": "Saray Mahallesi 688. Cadde No: 6/A, Kahramankazan / Ankara, Türkiye",
+      "lines": [
+        {
+          "l": "Santral",
+          "v": "+90 850 305 0 329"
+        },
+        {
+          "l": "WhatsApp",
+          "v": "+90 532 489 44 21"
+        },
+        {
+          "l": "Genel",
+          "v": "info@decoiz.com.tr"
+        },
+        {
+          "l": "Pazarlama",
+          "v": "pazarlama@decoiz.com.tr"
+        },
+        {
+          "l": "İhracat",
+          "v": "export@decoiz.com.tr"
+        },
+        {
+          "l": "İnsan kaynakları",
+          "v": "ik@decoiz.com.tr"
+        }
+      ],
+      "form_title": "Mesaj bırakın",
+      "form_submit": "Mesajı gönder"
+    },
+    "quote": {
+      "eyebrow": "Teklif",
+      "title": "Projenizi anlatın.",
+      "lead": "Ürün kodu, adet ve teslim yerini bırakın; satış ekibimiz aynı iş günü içinde dönüş yapsın. Yurt dışı talepleri ihracat ekibine yönlendirilir.",
+      "form_title": "Teklif talebi",
+      "form_submit": "Teklif talebini gönder",
+      "direct_title": "Doğrudan ulaşın",
+      "direct_export": "İhracat: export@decoiz.com.tr"
+    },
+    "careers": {
+      "eyebrow": "Kurumsal",
+      "title": "Işığı birlikte üretelim.",
+      "lead": "Kahramankazan fabrikamızda üretimden ihracata farklı ekiplerde çalışma fırsatı.",
+      "depts_title": "Departmanlar",
+      "depts": [
+        "Üretim / fabrika",
+        "İhracat",
+        "Muhasebe",
+        "Lojistik",
+        "Staj"
+      ],
+      "cv_note": "Özgeçmişinizi ik@decoiz.com.tr adresine de gönderebilirsiniz.",
+      "form_title": "Başvuru formu",
+      "form_submit": "Başvur"
+    },
+    "products": {
+      "eyebrow": "Ürünler",
+      "title": "Katalog · 121 model",
+      "lead": "Ürün ailesine göre filtreleyin; ürün sayfasından teklif listesine ekleyin."
+    },
+    "blog": {
+      "eyebrow": "Bilgi merkezi",
+      "title": "Direk seçerken bilmeniz gerekenler.",
+      "lead": "Teknik şartname, bakım ve akıllı aydınlatma üzerine kısa rehberler.",
+      "note": ""
+    },
+    "entry": {
+      "eyebrow": "Global marka · 18 ihracat ülkesi",
+      "title": "Işığın yeni şekli.",
+      "lead": "Haritada bir ülke seçin; site o ülkenin dilinde açılsın.",
+      "intro": "Lambalar yanıyor",
+      "list_title": "Ya da dilinizi listeden seçin"
+    },
+    "kvkk": {
+      "eyebrow": "Yasal",
+      "title": "KVKK aydınlatma metni",
+      "lead": "Kişisel Verilerin Korunması Kanunu kapsamında veri işleme politikamız.",
+      "note": ""
+    },
+    "export": {
+      "eyebrow": "İhracat",
+      "title": "{country} için aydınlatma direkleri",
+      "lead": "Kahramankazan'daki fabrikamızdan {country} ülkesine dekoratif, TEDAŞ tip, park-bahçe ve yol aydınlatma direkleri gönderiyoruz.",
+      "body": [
+        "Proje teklifi, teknik şartname ve sevkiyat planı için ihracat ekibimizle doğrudan iletişime geçebilirsiniz. Ürün kodu, adet ve teslim şehrini paylaşmanız yeterlidir.",
+        "Her direk sevkiyattan önce galvaniz kalınlığı ölçümü, ölçü kontrolü ve ışık testinden geçer. Gerekli sertifikaların güncel kopyaları talep üzerine paylaşılır."
+      ],
+      "region_label": "Bölge",
+      "cta": "İhracat talebi gönderin"
+    }
+  }
+}

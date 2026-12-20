@@ -1,0 +1,535 @@
+{
+  "lang": "fr",
+  "name": "Français",
+  "locale": "fr-FR",
+  "dir": "ltr",
+  "site_title": "Decoiz · Poteaux d'éclairage décoratifs",
+  "site_description": "Poteaux d'éclairage décoratifs, de type TEDAŞ, de parc et de voirie fabriqués à Kahramankazan, Ankara. Export vers 18 pays.",
+  "ui": {
+    "skip": "Aller au contenu",
+    "nav": {
+      "products": "Produits",
+      "corporate": "Entreprise",
+      "about": "À propos",
+      "vision": "Vision et mission",
+      "production": "Production",
+      "certificates": "Certificats qualité",
+      "sustainability": "Développement durable",
+      "careers": "Carrières",
+      "references": "Références",
+      "blog": "Centre de connaissances",
+      "contact": "Contact",
+      "quote": "Demander un devis",
+      "language": "Langue",
+      "menu": "Menu"
+    },
+    "cta": {
+      "quote": "Demander un devis",
+      "products": "Découvrir les produits",
+      "whatsapp": "Écrire sur WhatsApp",
+      "contact": "Contact",
+      "back": "Tous les produits",
+      "pdf": "Voir le certificat (PDF)",
+      "add": "Ajouter à la liste de devis",
+      "added": "Dans votre liste de devis",
+      "remove": "Retirer de la liste",
+      "send": "Envoyer",
+      "start": "Entrer sur le site",
+      "all": "Tous",
+      "read": "Lire l'article"
+    },
+    "map": {
+      "title": "Carte du monde",
+      "hint": "Cliquez sur un pays pour ouvrir le site dans sa langue.",
+      "legend_export": "Pays d'export",
+      "legend_full": "Langue entièrement disponible",
+      "legend_pending": "Traduction en préparation (ouvre en anglais)",
+      "choose": "Choisir une langue",
+      "pending_note": "La traduction complète de la langue de ce pays n'est pas encore prête. Le site s'ouvre en anglais.",
+      "origin": "Départ : Kahramankazan / Ankara",
+      "regions_word": "régions",
+      "from": "Départ",
+      "from_place": "Kahramankazan / Ankara",
+      "dest": "Destination",
+      "region": "Région",
+      "distance": "À vol d'oiseau",
+      "km": "km",
+      "drag": "Faites glisser pour tourner le globe, puis cliquez sur un pays pour ouvrir le site dans sa langue."
+    },
+    "footer": {
+      "address_label": "Adresse",
+      "contact_label": "Contact",
+      "quick": "Accès rapide",
+      "rights": "© Decoiz · Version de présentation",
+      "demo": "Proposition de design · Démo préparée pour Decoiz, ce n'est pas le site officiel de l'entreprise."
+    },
+    "product": {
+      "specs": "Caractéristiques techniques",
+      "related": "Autres modèles de la famille",
+      "family": "Famille de produits",
+      "code": "Code modèle",
+      "count": "modèles",
+      "quote_title": "Votre liste de devis",
+      "quote_empty": "Votre liste de devis est vide. Ajoutez des modèles depuis les pages produits.",
+      "quote_goto": "Aller au formulaire de devis",
+      "quote_count": "modèles sélectionnés"
+    },
+    "form": {
+      "name": "Nom complet",
+      "company": "Entreprise",
+      "email": "E-mail",
+      "phone": "Téléphone",
+      "code": "Code produit (facultatif)",
+      "qty": "Quantité (facultatif)",
+      "place": "Lieu de livraison (ville / pays)",
+      "note": "Note sur le projet (facultatif)",
+      "topic": "Sujet",
+      "topic_options": [
+        "Ventes",
+        "Export",
+        "Suggestion / réclamation",
+        "Autre"
+      ],
+      "kvkk": "J'ai lu la notice d'information et j'accepte le traitement de mes données pour répondre à ma demande.",
+      "demo": "L'envoi du formulaire n'est pas connecté dans cette version de présentation. Rien n'a été enregistré."
+    },
+    "slider": {
+      "pause": "Mettre le diaporama en pause",
+      "play": "Lancer le diaporama"
+    }
+  },
+  "home": {
+    "eyebrow": "Poteaux d'éclairage décoratifs · Ankara",
+    "title": "La nouvelle forme de la lumière.",
+    "lead": "Dans notre usine de Kahramankazan, nous concevons, galvanisons et expédions des poteaux d'éclairage décoratifs, de type TEDAŞ, de parc et de voirie vers 18 pays.",
+    "stats": [
+      {
+        "v": "130 000",
+        "l": "Capacité annuelle de luminaires"
+      },
+      {
+        "v": "5 000 m²",
+        "l": "Surface de production couverte"
+      },
+      {
+        "v": "18",
+        "l": "Pays d'export"
+      },
+      {
+        "v": "121",
+        "l": "Modèles au catalogue"
+      }
+    ],
+    "families_title": "Quatre grandes familles de produits",
+    "featured_title": "Poteaux à la une",
+    "world_title": "D'une usine au monde",
+    "world_lead": "Les points lumineux de la carte sont les pays où nous exportons. Choisissez-en un et nous ouvrirons le site dans sa langue.",
+    "process_title": "Un poteau en six étapes",
+    "certs_title": "Une lumière fabriquée selon les normes",
+    "refs_title": "Les villes nous font confiance",
+    "export_title": "Des poteaux allumés dans 18 pays",
+    "blog_title": "Centre de connaissances",
+    "cta_title": "Éclairons votre projet ensemble.",
+    "cta_text": "Indiquez le code produit, la quantité et le lieu du projet. Nous répondons le jour ouvré même.",
+    "elev_label": "Élévation · à l'échelle réelle",
+    "elev_person": "Personne · 1,75 m",
+    "elev_unit": "m",
+    "elev_hint": "Survolez un poteau",
+    "plate_label": "Plaque du fabricant · Kahramankazan / Ankara"
+  },
+  "families": {
+    "Dekoratif Tasarım Direkler": {
+      "id": "dekoratif",
+      "label": "Design décoratif",
+      "text": "Poteaux à motifs découpés au laser, panneaux logo et formes de bras sur mesure pour places, boulevards et entrées de ville."
+    },
+    "Tedaş Tip Onaylı Direkler": {
+      "id": "tedas",
+      "label": "Type TEDAŞ",
+      "text": "Poteaux de trottoir et de route conformes au cahier des charges technique TEDAŞ, prêts pour les dossiers d'appel d'offres."
+    },
+    "Yol ve Refüj Direkleri": {
+      "id": "yol",
+      "label": "Route et terre-plein",
+      "text": "Poteaux hauts et robustes pour terre-pleins, grandes routes et carrefours."
+    },
+    "Irak Tip Direkler": {
+      "id": "irak",
+      "label": "Type irakien",
+      "text": "Modèles de poteaux produits pour les projets d'éclairage de type irakien."
+    },
+    "Park ve Bahçe Direkleri": {
+      "id": "park",
+      "label": "Parc et jardin",
+      "text": "Poteaux élégants et légers pour allées piétonnes, parcs et résidences."
+    },
+    "Alüminyum Profil Direkler": {
+      "id": "aluminyum",
+      "label": "Profilé aluminium",
+      "text": "Poteaux légers et résistants à la corrosion, en profilé aluminium 6063TS."
+    },
+    "Bolard ve Aydınlatmalı Bank": {
+      "id": "bolard",
+      "label": "Bornes et bancs",
+      "text": "Bornes et bancs lumineux pour les espaces piétons."
+    }
+  },
+  "pages": {
+    "about": {
+      "eyebrow": "Entreprise",
+      "title": "Le nom de l'esthétique et de la qualité dans l'éclairage.",
+      "lead": "Poteaux d'éclairage décoratifs, systèmes d'éclairage routier et solutions pour parcs et jardins : de la conception à l'expédition, dans une seule usine.",
+      "about_title": "Qui sommes-nous",
+      "about_body": [
+        "Decoiz est l'un des plus grands fabricants turcs de poteaux d'éclairage, mesuré à ses exportations et à l'emploi.",
+        "Dans notre site couvert de 5 000 m², avec 150 collaborateurs, nous produisons 130 000 luminaires par an et exportons vers 18 pays.",
+        "Nos poteaux décoratifs, systèmes d'éclairage routier et solutions pour parcs et jardins répondent aux besoins variés de nos clients ; nos technologies économes en énergie soutiennent les économies d'énergie."
+      ],
+      "manager": {
+        "name": "Adnan Otuzoğlu",
+        "role": "Directeur général"
+      },
+      "facts": [
+        {
+          "v": "5 000 m²",
+          "l": "Surface de production couverte"
+        },
+        {
+          "v": "150",
+          "l": "Équipe d'experts"
+        },
+        {
+          "v": "130 000",
+          "l": "Capacité annuelle de luminaires"
+        },
+        {
+          "v": "18",
+          "l": "Pays d'export"
+        }
+      ],
+      "groups_title": "Nos sociétés du groupe",
+      "groups_lead": "Nous maintenons notre présence internationale grâce à nos sociétés du groupe.",
+      "groups": [
+        {
+          "t": "Decoiz Commerce extérieur",
+          "x": "Export des produits Decoiz et opérations de commerce international."
+        },
+        {
+          "t": "ADKO Défense",
+          "x": "Marque de marketing et d'export internationale pour l'éclairage et l'industrie de défense (Defense Industry Lighting Marketing)."
+        }
+      ]
+    },
+    "vision": {
+      "eyebrow": "Entreprise",
+      "title": "La signature nocturne des villes.",
+      "lead": "Nous considérons l'éclairage non seulement comme de la lumière, mais comme l'identité d'une ville.",
+      "vision_label": "Notre vision",
+      "vision": "Devenir la marque de poteaux d'éclairage décoratifs qui vient en premier à l'esprit et qui définit la silhouette nocturne des villes, en Turquie et dans chaque pays où nous exportons, grâce au design, à la qualité et à la longue durée de vie.",
+      "mission_label": "Notre mission",
+      "mission": "Fournir aux municipalités, entrepreneurs et concepteurs des poteaux d'éclairage esthétiques et sûrs, conformes aux cahiers des charges, dans les délais, avec une qualité mesurable et une production durable.",
+      "values_title": "Quatre principes",
+      "values": [
+        {
+          "t": "Qualité",
+          "x": "Nous fabriquons chaque poteau sur la base de normes, de mesures et d'essais : la qualité n'est pas un contrôle final, elle est la production elle-même."
+        },
+        {
+          "t": "Design",
+          "x": "Nous voyons le poteau comme la silhouette d'une ville et concevons l'esthétique avec la fonction."
+        },
+        {
+          "t": "Confiance",
+          "x": "Nous respectons les délais, les cahiers des charges et les mesures promis, et nous bâtissons des relations durables."
+        },
+        {
+          "t": "Responsabilité",
+          "x": "Nous assumons notre responsabilité envers l'environnement, nos collaborateurs et les villes que nos poteaux éclairent."
+        }
+      ]
+    },
+    "production": {
+      "eyebrow": "Production",
+      "title": "De la découpe à la lumière.",
+      "lead": "Conception, découpe, soudure, galvanisation, peinture et essais : chaque poteau est fabriqué sous un même toit dans notre usine de Kahramankazan.",
+      "facts": [
+        {
+          "l": "Surface de production couverte",
+          "v": "5 000 m²"
+        },
+        {
+          "l": "Équipe",
+          "v": "150 personnes"
+        },
+        {
+          "l": "Capacité annuelle",
+          "v": "130 000 luminaires"
+        },
+        {
+          "l": "Matériaux",
+          "v": "Acier ST37 · aluminium 6063"
+        },
+        {
+          "l": "Finition",
+          "v": "Galvanisation à chaud + peinture poudre"
+        },
+        {
+          "l": "Implantation",
+          "v": "Kahramankazan / Ankara"
+        }
+      ],
+      "steps_title": "Un poteau en six étapes",
+      "steps": [
+        {
+          "t": "Conception et études",
+          "x": "La forme, la hauteur et l'écartement des bras du poteau sont définis selon le tissu urbain, la classe de route et le calcul d'éclairage."
+        },
+        {
+          "t": "Découpe et pliage",
+          "x": "Tubes en acier ST37, profilés caissons et profilés aluminium 6063 sont découpés et pliés sur des lignes laser et CNC."
+        },
+        {
+          "t": "Soudure et assemblage",
+          "x": "Fûts, bras et panneaux décoratifs sont assemblés sur gabarits ; embase et liaisons sont contrôlées à la cote."
+        },
+        {
+          "t": "Galvanisation à chaud",
+          "x": "Un revêtement de zinc conforme à l'EN ISO 1461 et à l'ASTM A123 assure la protection anticorrosion."
+        },
+        {
+          "t": "Peinture électrostatique",
+          "x": "Peinture poudre RAL 9006, 7016, 1003, 9005 ou couleur sur mesure ; les panneaux logo sont préparés avec un éclairage LED."
+        },
+        {
+          "t": "Contrôle qualité et expédition",
+          "x": "Les poteaux sont mesurés, contrôlés en épaisseur de revêtement et testés à la lumière, puis emballés et expédiés dans toute la Turquie et vers 18 pays."
+        }
+      ]
+    },
+    "certificates": {
+      "eyebrow": "Entreprise",
+      "title": "Une lumière fabriquée selon les normes.",
+      "lead": "Nos certificats qualité, environnement, santé et sécurité au travail et produits. Les copies PDF à jour sont fournies sur demande.",
+      "items": [
+        {
+          "id": "iso9001",
+          "t": "Système de management de la qualité",
+          "x": "Conception, fabrication et vente de poteaux d'éclairage de parc, de jardin et de voirie en aluminium et en acier."
+        },
+        {
+          "id": "iso14001",
+          "t": "Système de management environnemental",
+          "x": "Suivi de l'impact environnemental de la production, tri des déchets et utilisation efficace des ressources."
+        },
+        {
+          "id": "iso45001",
+          "t": "Santé et sécurité au travail",
+          "x": "Évaluation des risques, formation et gestion des actions préventives sur les lignes de découpe, soudure et peinture."
+        },
+        {
+          "id": "en3834",
+          "t": "Qualité du soudage",
+          "x": "Exigences de qualité pour le soudage par fusion des matériaux métalliques : produits de structures soudées en acier."
+        },
+        {
+          "id": "en40-5",
+          "t": "Poteaux d'éclairage en acier",
+          "x": "Déclaration de performance au titre du Règlement sur les produits de construction (305/2011/UE), CE."
+        },
+        {
+          "id": "en40-6",
+          "t": "Poteaux d'éclairage en aluminium",
+          "x": "Déclaration de performance au titre du Règlement sur les produits de construction (305/2011/UE), CE."
+        },
+        {
+          "id": "tse",
+          "t": "Certificat de conformité aux critères",
+          "x": "Poteaux décoratifs en tube peint ; types simples, doubles, triples et à quatre directions."
+        },
+        {
+          "id": "iso1461",
+          "t": "Galvanisation à chaud",
+          "x": "Revêtement de zinc longue durée contre la corrosion des fûts en acier ; conforme à l'ASTM A123."
+        },
+        {
+          "id": "tedas",
+          "t": "Conformité au cahier des charges",
+          "x": "Poteaux de type TEDAŞ fabriqués conformément au cahier des charges technique de la société turque de distribution d'électricité (TEDAŞ)."
+        }
+      ],
+      "no_label": "N° de certificat",
+      "body_label": "Organisme",
+      "valid_label": "Valable jusqu'au",
+      "request_title": "Certificats à jour pour votre dossier d'appel d'offres",
+      "request_text": "Nous fournissons des copies à jour des certificats, rapports d'essais et mesures d'épaisseur de galvanisation pour vos dossiers d'appel d'offres et de qualification.",
+      "request_cta": "Demander les certificats"
+    },
+    "sustainability": {
+      "eyebrow": "Entreprise",
+      "title": "Des produits durables, la lumière là où elle doit être.",
+      "lead": "Nous appliquons le développement durable dans le choix des matériaux, le revêtement, la manière d'orienter la lumière et les conditions de travail, pas seulement dans un rapport.",
+      "pillars": [
+        {
+          "t": "Environnement",
+          "tag": "ISO 14001",
+          "x": [
+            "La galvanisation à chaud protège de la corrosion pour une longue durée : moins d'entretien, moins de remplacements.",
+            "L'acier et l'aluminium sont recyclables ; les déchets de production sont triés et envoyés à la valorisation.",
+            "La peinture poudre électrostatique ne contient pas de solvant ; l'excès de poudre est récupéré et réutilisé."
+          ]
+        },
+        {
+          "t": "Énergie et pollution lumineuse",
+          "tag": "EN 13201",
+          "x": [
+            "Fûts compatibles avec les luminaires LED ; éclairage uniforme avec moins de poteaux grâce à la bonne hauteur et au bon écartement.",
+            "Avec des luminaires orientés vers le bas et un bon écartement des bras, nous réduisons la lumière qui s'échappe vers le ciel.",
+            "Nous proposons un calcul d'éclairage préliminaire pour éviter d'installer plus de lumière que nécessaire."
+          ]
+        },
+        {
+          "t": "Santé et sécurité au travail",
+          "tag": "ISO 45001",
+          "x": [
+            "Évaluation des risques et formation régulière sur les lignes de découpe, soudure et galvanisation.",
+            "Les équipements de protection individuelle et les protecteurs de machines sont standard sur chaque ligne.",
+            "Les presque-accidents sont consignés et transformés en actions préventives."
+          ]
+        },
+        {
+          "t": "Qualité et traçabilité",
+          "tag": "ISO 9001",
+          "x": [
+            "Chaque code produit est traçable grâce aux relevés de matière, de revêtement et de peinture.",
+            "Les contrôles d'épaisseur de galvanisation et de dimensions sont consignés avant l'expédition.",
+            "Les pièces de rechange et la compatibilité bras-luminaire sont assurées pendant de nombreuses années."
+          ]
+        },
+        {
+          "t": "Communauté",
+          "tag": "Kahramankazan",
+          "x": [
+            "Nous contribuons à l'emploi local avec notre équipe de 150 personnes à Kahramankazan.",
+            "Nous accueillons des stagiaires de lycées professionnels et d'universités dans la production.",
+            "Nous fabriquons des produits qui rendent les parcs et les routes des villes plus sûrs."
+          ]
+        }
+      ],
+      "dark_title": "Une nuit qui mérite d'être protégée.",
+      "dark_text": "La lumière ne tombe que là où elle est nécessaire. Avec la bonne hauteur, un bon écartement et des luminaires orientés vers le bas, le ciel reste sombre et l'éblouissement comme le gaspillage d'énergie diminuent.",
+      "dark_correct": "Bien orientée",
+      "dark_wrong": "Mal orientée"
+    },
+    "references": {
+      "eyebrow": "Références",
+      "title": "Les villes où notre lumière brille.",
+      "lead": "Poteaux Decoiz dans des projets municipaux, d'entrepreneurs et à l'étranger.",
+      "munis_title": "Références publiques",
+      "munis": [
+        "Municipalité métropolitaine d'Istanbul",
+        "Municipalité métropolitaine d'Erzurum",
+        "Municipalité de Giresun",
+        "Municipalité métropolitaine de Malatya",
+        "Municipalité de Sivas",
+        "Municipalité métropolitaine de Trabzon"
+      ],
+      "export_title": "Expéditions vers 18 pays",
+      "export_lead": "Manifeste d'expédition : pays d'export desservis depuis Kahramankazan / Ankara."
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Parlons-en à l'usine.",
+      "lead": "Contactez directement nos équipes commerciale, export et support.",
+      "address_label": "Adresse",
+      "address": "Saray Mahallesi 688. Cadde No: 6/A, Kahramankazan / Ankara, Türkiye",
+      "lines": [
+        {
+          "l": "Standard",
+          "v": "+90 850 305 0 329"
+        },
+        {
+          "l": "WhatsApp",
+          "v": "+90 532 489 44 21"
+        },
+        {
+          "l": "Général",
+          "v": "info@decoiz.com.tr"
+        },
+        {
+          "l": "Marketing",
+          "v": "pazarlama@decoiz.com.tr"
+        },
+        {
+          "l": "Export",
+          "v": "export@decoiz.com.tr"
+        },
+        {
+          "l": "Ressources humaines",
+          "v": "ik@decoiz.com.tr"
+        }
+      ],
+      "form_title": "Laissez un message",
+      "form_submit": "Envoyer le message"
+    },
+    "quote": {
+      "eyebrow": "Devis",
+      "title": "Décrivez-nous votre projet.",
+      "lead": "Indiquez le code produit, la quantité et le lieu de livraison ; notre équipe commerciale répond le jour ouvré même. Les demandes export sont transmises à notre équipe export.",
+      "form_title": "Demande de devis",
+      "form_submit": "Envoyer la demande de devis",
+      "direct_title": "Contactez-nous directement",
+      "direct_export": "Export : export@decoiz.com.tr"
+    },
+    "careers": {
+      "eyebrow": "Entreprise",
+      "title": "Produisons la lumière ensemble.",
+      "lead": "Travaillez dans différentes équipes, de la production à l'export, dans notre usine de Kahramankazan.",
+      "depts_title": "Départements",
+      "depts": [
+        "Production / usine",
+        "Export",
+        "Comptabilité",
+        "Logistique",
+        "Stage"
+      ],
+      "cv_note": "Vous pouvez aussi envoyer votre CV à ik@decoiz.com.tr.",
+      "form_title": "Formulaire de candidature",
+      "form_submit": "Postuler"
+    },
+    "products": {
+      "eyebrow": "Produits",
+      "title": "Catalogue · 121 modèles",
+      "lead": "Filtrez par famille de produits et ajoutez des modèles à votre liste de devis depuis la page produit."
+    },
+    "blog": {
+      "eyebrow": "Centre de connaissances",
+      "title": "Ce qu'il faut savoir pour choisir un poteau.",
+      "lead": "Guides courts sur les spécifications techniques, l'entretien et l'éclairage intelligent.",
+      "note": ""
+    },
+    "entry": {
+      "eyebrow": "Marque mondiale · 18 pays d'export",
+      "title": "La nouvelle forme de la lumière.",
+      "lead": "Choisissez un pays sur la carte ; le site s'ouvre dans la langue de ce pays.",
+      "intro": "Les lampes s'allument",
+      "list_title": "Ou choisissez votre langue dans la liste"
+    },
+    "kvkk": {
+      "eyebrow": "Mentions légales",
+      "title": "Notice d'information (KVKK)",
+      "lead": "Notre politique de traitement des données personnelles au titre de la loi turque KVKK.",
+      "note": ""
+    },
+    "export": {
+      "eyebrow": "Export",
+      "title": "Poteaux d'éclairage : {country}",
+      "lead": "Depuis notre usine de Kahramankazan, nous expédions des poteaux d'éclairage décoratifs, de type TEDAŞ, de parc et de voirie. Destination : {country}.",
+      "body": [
+        "Pour les devis de projet, les cahiers des charges techniques et les plans d'expédition, contactez directement notre équipe export. Le code produit, la quantité et la ville de livraison suffisent.",
+        "Chaque poteau est contrôlé en épaisseur de revêtement, en dimensions et par un essai de lumière avant expédition. Les copies à jour des certificats sont fournies sur demande."
+      ],
+      "region_label": "Région",
+      "cta": "Envoyer une demande d'export"
+    }
+  }
+}

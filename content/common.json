@@ -1,0 +1,379 @@
+{
+  "_note": "Language-neutral data shared by every language. Changing a value here changes it everywhere.",
+  "export_codes": [
+    "IQ",
+    "AZ",
+    "GE",
+    "TM",
+    "UZ",
+    "KZ",
+    "LY",
+    "DZ",
+    "SA",
+    "QA",
+    "AE",
+    "KW",
+    "RO",
+    "BG",
+    "AL",
+    "XK",
+    "SD",
+    "NG"
+  ],
+  "featured_codes": [
+    "DCZ-23640",
+    "DCZ-006",
+    "DCZ-23906",
+    "DCZ-22390",
+    "DCZ-23270"
+  ],
+  "certificates": [
+    {
+      "id": "iso9001",
+      "std": "ISO 9001",
+      "no": "MS.0369.4465",
+      "body": "CAS Sertifikasyon",
+      "valid": "12.04.2027"
+    },
+    {
+      "id": "iso14001",
+      "std": "ISO 14001",
+      "no": "MS.0369.4466",
+      "body": "CAS Sertifikasyon",
+      "valid": "12.04.2027"
+    },
+    {
+      "id": "iso45001",
+      "std": "ISO 45001",
+      "no": "MS.0369.4467",
+      "body": "CAS Sertifikasyon",
+      "valid": "12.04.2027"
+    },
+    {
+      "id": "en3834",
+      "std": "EN ISO 3834-2",
+      "no": "QMS 22122289-3834",
+      "body": "BvA Belgelendirme",
+      "valid": "27.12.2027"
+    },
+    {
+      "id": "en40-5",
+      "std": "EN 40-5",
+      "no": "2344-CPR-0259",
+      "body": "BvA Belgelendirme",
+      "valid": "27.12.2027"
+    },
+    {
+      "id": "en40-6",
+      "std": "EN 40-6",
+      "no": "2344-CPR-0277",
+      "body": "BvA Belgelendirme",
+      "valid": "05.01.2027"
+    },
+    {
+      "id": "tse",
+      "std": "TSE K 425",
+      "no": "0354415-TSEK-01/01",
+      "body": "Türk Standardları Enstitüsü",
+      "valid": "07.01.2027"
+    },
+    {
+      "id": "iso1461",
+      "std": "EN ISO 1461",
+      "no": "",
+      "body": "",
+      "valid": ""
+    },
+    {
+      "id": "tedas",
+      "std": "TEDAŞ",
+      "no": "",
+      "body": "",
+      "valid": ""
+    }
+  ],
+  "countries": {
+    "IQ": {
+      "slug": "iraq",
+      "region": "middle_east",
+      "names": {
+        "tr": "Irak",
+        "en": "Iraq",
+        "ar": "العراق",
+        "fr": "Irak",
+        "de": "Irak",
+        "ru": "Ирак"
+      }
+    },
+    "AZ": {
+      "slug": "azerbaijan",
+      "region": "caucasus",
+      "names": {
+        "tr": "Azerbaycan",
+        "en": "Azerbaijan",
+        "ar": "أذربيجان",
+        "fr": "Azerbaïdjan",
+        "de": "Aserbaidschan",
+        "ru": "Азербайджан"
+      }
+    },
+    "GE": {
+      "slug": "georgia",
+      "region": "caucasus",
+      "names": {
+        "tr": "Gürcistan",
+        "en": "Georgia",
+        "ar": "جورجيا",
+        "fr": "Géorgie",
+        "de": "Georgien",
+        "ru": "Грузия"
+      }
+    },
+    "TM": {
+      "slug": "turkmenistan",
+      "region": "central_asia",
+      "names": {
+        "tr": "Türkmenistan",
+        "en": "Turkmenistan",
+        "ar": "تركمانستان",
+        "fr": "Turkménistan",
+        "de": "Turkmenistan",
+        "ru": "Туркменистан"
+      }
+    },
+    "UZ": {
+      "slug": "uzbekistan",
+      "region": "central_asia",
+      "names": {
+        "tr": "Özbekistan",
+        "en": "Uzbekistan",
+        "ar": "أوزبكستان",
+        "fr": "Ouzbékistan",
+        "de": "Usbekistan",
+        "ru": "Узбекистан"
+      }
+    },
+    "KZ": {
+      "slug": "kazakhstan",
+      "region": "central_asia",
+      "names": {
+        "tr": "Kazakistan",
+        "en": "Kazakhstan",
+        "ar": "كازاخستان",
+        "fr": "Kazakhstan",
+        "de": "Kasachstan",
+        "ru": "Казахстан"
+      }
+    },
+    "LY": {
+      "slug": "libya",
+      "region": "north_africa",
+      "names": {
+        "tr": "Libya",
+        "en": "Libya",
+        "ar": "ليبيا",
+        "fr": "Libye",
+        "de": "Libyen",
+        "ru": "Ливия"
+      }
+    },
+    "DZ": {
+      "slug": "algeria",
+      "region": "north_africa",
+      "names": {
+        "tr": "Cezayir",
+        "en": "Algeria",
+        "ar": "الجزائر",
+        "fr": "Algérie",
+        "de": "Algerien",
+        "ru": "Алжир"
+      }
+    },
+    "SA": {
+      "slug": "saudi-arabia",
+      "region": "gulf",
+      "names": {
+        "tr": "Suudi Arabistan",
+        "en": "Saudi Arabia",
+        "ar": "السعودية",
+        "fr": "Arabie saoudite",
+        "de": "Saudi-Arabien",
+        "ru": "Саудовская Аравия"
+      }
+    },
+    "QA": {
+      "slug": "qatar",
+      "region": "gulf",
+      "names": {
+        "tr": "Katar",
+        "en": "Qatar",
+        "ar": "قطر",
+        "fr": "Qatar",
+        "de": "Katar",
+        "ru": "Катар"
+      }
+    },
+    "AE": {
+      "slug": "united-arab-emirates",
+      "region": "gulf",
+      "names": {
+        "tr": "BAE",
+        "en": "United Arab Emirates",
+        "ar": "الإمارات",
+        "fr": "Émirats arabes unis",
+        "de": "Vereinigte Arabische Emirate",
+        "ru": "ОАЭ"
+      }
+    },
+    "KW": {
+      "slug": "kuwait",
+      "region": "gulf",
+      "names": {
+        "tr": "Kuveyt",
+        "en": "Kuwait",
+        "ar": "الكويت",
+        "fr": "Koweït",
+        "de": "Kuwait",
+        "ru": "Кувейт"
+      }
+    },
+    "RO": {
+      "slug": "romania",
+      "region": "europe",
+      "names": {
+        "tr": "Romanya",
+        "en": "Romania",
+        "ar": "رومانيا",
+        "fr": "Roumanie",
+        "de": "Rumänien",
+        "ru": "Румыния"
+      }
+    },
+    "BG": {
+      "slug": "bulgaria",
+      "region": "europe",
+      "names": {
+        "tr": "Bulgaristan",
+        "en": "Bulgaria",
+        "ar": "بلغاريا",
+        "fr": "Bulgarie",
+        "de": "Bulgarien",
+        "ru": "Болгария"
+      }
+    },
+    "AL": {
+      "slug": "albania",
+      "region": "balkans",
+      "names": {
+        "tr": "Arnavutluk",
+        "en": "Albania",
+        "ar": "ألبانيا",
+        "fr": "Albanie",
+        "de": "Albanien",
+        "ru": "Албания"
+      }
+    },
+    "XK": {
+      "slug": "kosovo",
+      "region": "balkans",
+      "names": {
+        "tr": "Kosova",
+        "en": "Kosovo",
+        "ar": "كوسوفو",
+        "fr": "Kosovo",
+        "de": "Kosovo",
+        "ru": "Косово"
+      }
+    },
+    "SD": {
+      "slug": "sudan",
+      "region": "africa",
+      "names": {
+        "tr": "Sudan",
+        "en": "Sudan",
+        "ar": "السودان",
+        "fr": "Soudan",
+        "de": "Sudan",
+        "ru": "Судан"
+      }
+    },
+    "NG": {
+      "slug": "nigeria",
+      "region": "africa",
+      "names": {
+        "tr": "Nijerya",
+        "en": "Nigeria",
+        "ar": "نيجيريا",
+        "fr": "Nigeria",
+        "de": "Nigeria",
+        "ru": "Нигерия"
+      }
+    }
+  },
+  "regions": {
+    "middle_east": {
+      "tr": "Orta Doğu",
+      "en": "Middle East",
+      "ar": "الشرق الأوسط",
+      "fr": "Moyen-Orient",
+      "de": "Naher Osten",
+      "ru": "Ближний Восток"
+    },
+    "caucasus": {
+      "tr": "Kafkasya",
+      "en": "Caucasus",
+      "ar": "القوقاز",
+      "fr": "Caucase",
+      "de": "Kaukasus",
+      "ru": "Кавказ"
+    },
+    "central_asia": {
+      "tr": "Orta Asya",
+      "en": "Central Asia",
+      "ar": "آسيا الوسطى",
+      "fr": "Asie centrale",
+      "de": "Zentralasien",
+      "ru": "Центральная Азия"
+    },
+    "north_africa": {
+      "tr": "Kuzey Afrika",
+      "en": "North Africa",
+      "ar": "شمال أفريقيا",
+      "fr": "Afrique du Nord",
+      "de": "Nordafrika",
+      "ru": "Северная Африка"
+    },
+    "gulf": {
+      "tr": "Körfez",
+      "en": "Gulf",
+      "ar": "الخليج",
+      "fr": "Golfe",
+      "de": "Golf",
+      "ru": "Персидский залив"
+    },
+    "europe": {
+      "tr": "Avrupa",
+      "en": "Europe",
+      "ar": "أوروبا",
+      "fr": "Europe",
+      "de": "Europa",
+      "ru": "Европа"
+    },
+    "balkans": {
+      "tr": "Balkanlar",
+      "en": "Balkans",
+      "ar": "البلقان",
+      "fr": "Balkans",
+      "de": "Balkan",
+      "ru": "Балканы"
+    },
+    "africa": {
+      "tr": "Afrika",
+      "en": "Africa",
+      "ar": "أفريقيا",
+      "fr": "Afrique",
+      "de": "Afrika",
+      "ru": "Африка"
+    }
+  }
+}
