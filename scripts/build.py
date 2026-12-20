@@ -20,6 +20,7 @@ import os
 import re
 import shutil
 import sys
+from urllib.parse import quote
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -380,12 +381,52 @@ def build_header(lang: str, slug: str) -> str:
 </header>'''
 
 
+WA_NUMBER = "905324894421"   # the WhatsApp line in the contact list (+90 532 489 44 21)
+# WhatsApp mark drawn for this site: a speech bubble with a handset.
+WA_SVG = ('<svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">'
+          '<path d="M16 3.6A12.4 12.4 0 0 0 5.3 22.3L3.7 28.3l6.2-1.6A12.4 12.4 0 1 0 16 3.6z" fill="none" '
+          'stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>'
+          '<path d="M11.7 9.7c.4-.4 1-.4 1.3.1l1.3 2.2c.3.5.2 1-.2 1.4l-.8.8c.8 1.7 2.2 3.1 3.9 3.9l.8-.8c.4-.4 1-.5 '
+          '1.4-.2l2.2 1.3c.5.3.5.9.1 1.3l-1 1c-.9.9-2.3 1.1-3.4.5-2.9-1.5-5.2-3.8-6.7-6.7-.6-1.1-.4-2.5.5-3.4z" '
+          'fill="currentColor"/></svg>')
+
+
+def wa_url(text: str) -> str:
+    return f"https://wa.me/{WA_NUMBER}?text={quote(text)}"
+
+
+def contact_link(lang: str, value: str) -> tuple[str, str, str]:
+    """(href, kind, extra attributes) for one contact line: e-mail, WhatsApp or telephone."""
+    digits = re.sub(r"\D", "", value)
+    if "@" in value:
+        return f"mailto:{value}", "mail", ""
+    if digits == WA_NUMBER:
+        return wa_url(CONTENTS[lang]["ui"]["wa"]["msg"]), "wa", ' target="_blank" rel="noopener"'
+    return f"tel:+{digits}", "call", ""
+
+
+def wa_lamp(lang: str) -> str:
+    """The WhatsApp lamp that hangs in the corner of every page and swings as the page scrolls.
+    site.js fills in the message: the product on a product page, the quote list when it has items."""
+    ui = CONTENTS[lang]["ui"]
+    w = ui["wa"]
+    data = " ".join(f'data-{k.replace("_", "-")}="{e(v)}"' for k, v in w.items())
+    return (f'<a class="wa-lamp" href="{e(wa_url(w["msg"]))}" target="_blank" rel="noopener" data-wa {data} '
+            f'aria-label="{e(ui["cta"]["whatsapp"])}">'
+            '<span class="wa-cord" aria-hidden="true"></span>'
+            f'<span class="wa-bulb">{WA_SVG}<b class="wa-count" data-wa-count hidden>0</b></span>'
+            f'<span class="wa-text"><b>{e(ui["cta"]["whatsapp"])}</b><small data-wa-hint>{e(w["hint"])}</small></span></a>')
+
+
 def build_footer(lang: str) -> str:
     c = CONTENTS[lang]
     ui, pages = c["ui"], c["pages"]
     f = ui["footer"]
     contact = pages["contact"]
-    lines = "".join(f"<li><span>{e(x['l'])}</span>{e(x['v'])}</li>" for x in contact["lines"][:4])
+    lines = ""
+    for x in contact["lines"][:4]:
+        link, _, extra = contact_link(lang, x["v"])
+        lines += f'<li><span>{e(x["l"])}</span><a href="{e(link)}"{extra} dir="ltr">{e(x["v"])}</a></li>'
     quick = [("products", ui["nav"]["products"]), ("about", ui["nav"]["about"]), ("certificates", ui["nav"]["certificates"]),
              ("references", ui["nav"]["references"]), ("blog", ui["nav"]["blog"]), ("contact", ui["nav"]["contact"])]
     quick_links = "".join(f'<li><a href="{href(lang, s)}">{e(label)}</a></li>' for s, label in quick)
@@ -446,6 +487,7 @@ def render_page(lang: str, slug: str, title: str, desc: str, body: str, jsonld: 
 {body}
 </main>
 {build_footer(lang)}
+{wa_lamp(lang)}
 <script src="/assets/site.js" defer></script>
 </body>
 </html>
@@ -983,7 +1025,12 @@ def page_contact(lang: str) -> str:
     c = CONTENTS[lang]
     p = c["pages"]["contact"]
     f = c["ui"]["form"]
-    lines = "".join(f"<div><dt>{e(x['l'])}</dt><dd>{e(x['v'])}</dd></div>" for x in p["lines"])
+    act = CONTENTS[lang]["ui"]["act"]
+    lines = ""
+    for x in p["lines"]:
+        link, kind, extra = contact_link(lang, x["v"])
+        lines += (f'<div><dt>{e(x["l"])}</dt><dd><a class="cline cline-{kind}" href="{e(link)}"{extra}>'
+                  f'<span class="cline-v" dir="ltr">{e(x["v"])}</span><span class="cline-act">{e(act[kind])} →</span></a></dd></div>')
     return hero(p["eyebrow"], p["title"], p["lead"]) + f'''
 <section class="section light">
   <div class="container split">
