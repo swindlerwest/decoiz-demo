@@ -108,6 +108,7 @@
     });
     const panel = document.querySelector('[data-quote-list]');
     if (panel) renderQuotePanel(panel, list);
+    window.dispatchEvent(new Event('decoiz:quote'));
   };
   document.addEventListener('click', (ev) => {
     const add = ev.target.closest('[data-add]');
@@ -121,6 +122,85 @@
     if (rm) writeQuote(readQuote().filter((c) => c !== rm.dataset.remove));
   });
   paintQuote();
+
+  // WhatsApp lamp: hangs in the corner, swings with the scroll and opens WhatsApp with a ready
+  // message: the quote list's products if there are any, else the product on this page, else a greeting.
+  const wa = document.querySelector('[data-wa]');
+  if (wa) {
+    const d = wa.dataset;
+    const hintEl = wa.querySelector('[data-wa-hint]');
+    const countEl = wa.querySelector('[data-wa-count]');
+    const addBtn = document.querySelector('main [data-add]');   // only a product page has one
+    const code = addBtn ? addBtn.dataset.add : '';
+    const base = wa.getAttribute('href').split('?')[0];
+    const fill = (s, vars) => s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
+    let hintTimer = null;
+    const flashHint = (ms) => {
+      wa.classList.add('is-hint');
+      clearTimeout(hintTimer);
+      hintTimer = setTimeout(() => wa.classList.remove('is-hint'), ms);
+    };
+    let lastCount = -1;
+    const updateWa = () => {
+      const list = readQuote();
+      let msg = d.msg;
+      let hint = d.hint;
+      if (list.length) {
+        msg = fill(d.msgQuote, { codes: list.join(', ') });
+        hint = fill(d.hintQuote, { n: list.length });
+      } else if (code) {
+        msg = fill(d.msgProduct, { code });
+        hint = fill(d.hintProduct, { code });
+      }
+      wa.href = `${base}?text=${encodeURIComponent(msg)}`;
+      hintEl.textContent = hint;
+      countEl.textContent = String(list.length);
+      countEl.hidden = list.length === 0;
+      if (lastCount !== -1 && list.length !== lastCount && wa.classList.contains('is-shown')) flashHint(2600);
+      lastCount = list.length;
+    };
+    updateWa();
+    window.addEventListener('decoiz:quote', updateWa);
+
+    // Appears once the visitor starts reading (on the home page: after the slider); the first
+    // time in a session it says what it is for a moment.
+    const threshold = () => (body.dataset.page === '' ? window.innerHeight * 0.6 : 140);
+    let angle = 0;
+    let vel = 0;
+    let raf = 0;
+    let lastY = window.scrollY;
+    let lastT = performance.now();
+    const swing = () => {
+      vel += -angle * 0.05;
+      vel *= 0.92;
+      angle = Math.max(-14, Math.min(14, angle + vel));
+      if (Math.abs(angle) < 0.03 && Math.abs(vel) < 0.03) {
+        angle = 0; vel = 0; raf = 0;
+        wa.style.setProperty('--swing', '0deg');
+        return;
+      }
+      wa.style.setProperty('--swing', `${angle.toFixed(2)}deg`);
+      raf = requestAnimationFrame(swing);
+    };
+    const onScroll = () => {
+      const shown = window.scrollY > threshold();
+      if (shown && !wa.classList.contains('is-shown')) {
+        wa.classList.add('is-shown');
+        if (!sessionStorage.getItem('decoiz-wa')) { sessionStorage.setItem('decoiz-wa', '1'); flashHint(3200); }
+      } else if (!shown && wa.classList.contains('is-shown')) {
+        wa.classList.remove('is-shown');
+      }
+      if (reduce) return;
+      const now = performance.now();
+      const v = (window.scrollY - lastY) / Math.max(16, now - lastT);   // px per ms
+      lastY = window.scrollY;
+      lastT = now;
+      vel += Math.max(-1.6, Math.min(1.6, -v * 0.9));
+      if (!raf) raf = requestAnimationFrame(swing);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
 
   // Product filters (also honours ?family=<id> from the home page)
   const grid = document.querySelector('[data-product-grid]');
