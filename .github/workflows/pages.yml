@@ -1,0 +1,55 @@
+# Builds the six-language site and publishes it on GitHub Pages as the proposal demo.
+# One-time setup in the repository: Settings → Pages → Build and deployment → Source: "GitHub Actions".
+name: Demo sitesi (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      # base_url is https://<user>.github.io/<repository> (or the custom domain);
+      # base_path is /<repository> (empty for a custom domain or a <user>.github.io repository).
+      - name: Siteyi derle
+        env:
+          DECOIZ_SITE_URL: ${{ steps.pages.outputs.base_url }}
+          DECOIZ_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          DECOIZ_DEMO: "1"
+        run: |
+          python scripts/build.py
+          python scripts/check_parity.py
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
