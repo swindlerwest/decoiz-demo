@@ -1,0 +1,9 @@
+# Built output: GitHub Actions builds it again on every push (.github/workflows/pages.yml)
+dist/
+build/
+
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
