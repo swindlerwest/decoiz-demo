@@ -96,6 +96,19 @@
     "slider": {
       "lights_off": "Işıkları kapat",
       "lights_on": "Işıkları aç"
+    },
+    "wa": {
+      "hint": "Satış ekibine doğrudan",
+      "hint_product": "{code} hakkında",
+      "hint_quote": "Teklif listesi: {n} ürün",
+      "msg": "Merhaba Decoiz, aydınlatma direkleri hakkında bilgi almak istiyorum.",
+      "msg_product": "Merhaba Decoiz, {code} kodlu ürün hakkında bilgi ve fiyat almak istiyorum.",
+      "msg_quote": "Merhaba Decoiz, teklif listemdeki ürünler için fiyat almak istiyorum: {codes}"
+    },
+    "act": {
+      "call": "Ara",
+      "wa": "Yaz",
+      "mail": "E-posta"
     }
   },
   "home": {

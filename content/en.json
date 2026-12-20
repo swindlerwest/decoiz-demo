@@ -96,6 +96,19 @@
     "slider": {
       "lights_off": "Lights off",
       "lights_on": "Lights on"
+    },
+    "wa": {
+      "hint": "Straight to our sales team",
+      "hint_product": "About {code}",
+      "hint_quote": "Quote list: {n} items",
+      "msg": "Hello Decoiz, I would like information about your lighting poles.",
+      "msg_product": "Hello Decoiz, I would like information and a price for product {code}.",
+      "msg_quote": "Hello Decoiz, I would like a quote for the products on my list: {codes}"
+    },
+    "act": {
+      "call": "Call",
+      "wa": "Message",
+      "mail": "Email"
     }
   },
   "home": {

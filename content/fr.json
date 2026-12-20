@@ -96,6 +96,19 @@
     "slider": {
       "lights_off": "Éteindre",
       "lights_on": "Allumer"
+    },
+    "wa": {
+      "hint": "Directement à notre équipe commerciale",
+      "hint_product": "À propos de {code}",
+      "hint_quote": "Liste de devis : {n} produits",
+      "msg": "Bonjour Decoiz, je souhaite des informations sur vos mâts d'éclairage.",
+      "msg_product": "Bonjour Decoiz, je souhaite des informations et un prix pour le produit {code}.",
+      "msg_quote": "Bonjour Decoiz, je souhaite un devis pour les produits de ma liste : {codes}"
+    },
+    "act": {
+      "call": "Appeler",
+      "wa": "Écrire",
+      "mail": "E-mail"
     }
   },
   "home": {

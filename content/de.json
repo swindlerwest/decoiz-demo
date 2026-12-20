@@ -96,6 +96,19 @@
     "slider": {
       "lights_off": "Licht aus",
       "lights_on": "Licht an"
+    },
+    "wa": {
+      "hint": "Direkt zu unserem Vertrieb",
+      "hint_product": "Zu {code}",
+      "hint_quote": "Angebotsliste: {n} Produkte",
+      "msg": "Hallo Decoiz, ich hätte gern Informationen zu Ihren Lichtmasten.",
+      "msg_product": "Hallo Decoiz, ich hätte gern Informationen und einen Preis für das Produkt {code}.",
+      "msg_quote": "Hallo Decoiz, ich hätte gern ein Angebot für die Produkte auf meiner Liste: {codes}"
+    },
+    "act": {
+      "call": "Anrufen",
+      "wa": "Schreiben",
+      "mail": "E-Mail"
     }
   },
   "home": {
