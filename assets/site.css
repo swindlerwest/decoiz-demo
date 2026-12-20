@@ -392,9 +392,30 @@ html[lang="ar"] .sc-name { font-size: 1.05rem; line-height: 1.5; }
 /* municipality logos sit on cream plates inside the dark band, so every logo stays legible */
 .ref-logos { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1px; margin: 0; padding: 0; background: var(--line-dark); border: 1px solid var(--line-dark); }
 .ref-logos li { list-style: none; display: grid; justify-items: center; align-content: space-between; gap: 18px; min-height: 190px; padding: 30px 14px 20px; background: var(--paper); text-align: center; }
-.ref-logos img { height: 78px; width: auto; filter: grayscale(1) contrast(1.08); opacity: .82; transition: filter .4s ease, opacity .4s ease, transform .4s ease; }
-.ref-logos li:hover img { filter: none; opacity: 1; transform: translateY(-3px); }
-.ref-logos span { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--text-2); }
+/* Each tile is a street at night: dark, the logo a faint grey silhouette. When its lamp comes on
+   (hover; on touch screens one after another as the grid scrolls in) it flickers, warm light falls
+   from the top and the logo appears in its own colours. */
+.ref-logos li { position: relative; isolation: isolate; overflow: hidden; }
+.ref-logos li::before {   /* the dark of night, over the logo */
+  content: ""; position: absolute; inset: 0; z-index: 1; background: #12110d; opacity: .87; pointer-events: none;
+}
+.ref-logos li::after {    /* the pool of light, behind the logo */
+  content: ""; position: absolute; z-index: -1; left: 50%; top: 0; width: 150%; height: 120%; transform: translateX(-50%); pointer-events: none;
+  background: radial-gradient(ellipse 50% 70% at 50% 0, rgba(255, 212, 130, .78), rgba(255, 214, 140, .24) 48%, rgba(255, 216, 140, 0) 76%);
+  opacity: 0; transition: opacity .5s ease;
+}
+.ref-lamp {               /* the lamp head at the top edge of the tile */
+  position: absolute; z-index: 3; top: 0; left: 50%; width: 40px; height: 5px; transform: translateX(-50%);
+  background: #6c665c; border-radius: 0 0 4px 4px; transition: background .3s ease, box-shadow .3s ease;
+}
+.ref-logos img { height: 78px; width: auto; filter: grayscale(1) brightness(1.15); transition: filter .5s ease, transform .5s ease; }
+.ref-logos span { position: relative; z-index: 2; font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--mute-d); transition: color .4s ease; }
+.ref-logos li:hover::before, .ref-logos li.is-lit::before { opacity: 0; animation: refOn .75s ease-out both; }
+.ref-logos li:hover::after, .ref-logos li.is-lit::after { opacity: 1; }
+.ref-logos li:hover .ref-lamp, .ref-logos li.is-lit .ref-lamp { background: #fff6dc; box-shadow: 0 0 10px 3px rgba(255, 214, 140, .95), 0 0 34px 10px rgba(255, 190, 100, .45); }
+.ref-logos li:hover img, .ref-logos li.is-lit img { filter: drop-shadow(0 6px 16px rgba(190, 120, 30, .22)); transform: translateY(-2px); }
+.ref-logos li:hover span, .ref-logos li.is-lit span { color: var(--ink); }
+@keyframes refOn { 0% { opacity: .87; } 12% { opacity: .15; } 20% { opacity: .62; } 32% { opacity: 0; } 100% { opacity: 0; } }
 .munis { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
 .muni { padding: 26px 0; border-bottom: 1px solid var(--line); font-family: var(--display); font-weight: 700; font-size: 1.5rem; text-transform: uppercase; line-height: 1.05; padding-inline-end: 20px; }
 html[lang="ar"] .muni { font-family: Tahoma, sans-serif; font-size: 1.1rem; }
@@ -712,7 +733,7 @@ html[lang="ar"] .elev-name { font-family: Tahoma, sans-serif; font-size: 1.25rem
   position: absolute; inset-inline: -36px -22px; bottom: 0; height: 14px; transform: translateY(100%);
   border-top: 1.5px solid var(--ink); background: repeating-linear-gradient(-45deg, rgba(14, 13, 11, .35) 0 1px, transparent 1px 7px);
 }
-.elev-pips { display: none; }
+.elev-pips, .elev-now { display: none; }
 
 
 /* ---------- home 03: export manifest on a globe of light points ---------- */
@@ -986,29 +1007,35 @@ html[dir="rtl"] .reg-row:hover .reg-go { transform: translateX(-6px); }
 /* Phones and tablets: list and sheet side by side, held on screen while the page scrolls past;
    each stretch of scrolling opens the next family and slides the drawing to its pole (site.js). */
 @media (max-width: 980px) and (prefers-reduced-motion: no-preference) {
+  /* The heading and the sheet fill the screen right under the header: no empty bands. */
   .elev-track::after { content: ""; display: block; height: calc(var(--n) * 46svh); }
-  .elev {
-    position: sticky; top: calc(var(--hdr) + 14px); grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
-    gap: 14px; align-items: center; min-height: calc(100svh - var(--hdr) - 28px);
-  }
-  .elev-side { align-self: stretch; display: flex; flex-direction: column; justify-content: center; gap: 18px; }
-  .elev-row { grid-template-columns: 1fr; gap: 4px; padding: 12px 0; }
+  .elev-stick { position: sticky; top: var(--hdr); height: calc(100svh - var(--hdr)); display: flex; flex-direction: column; padding: 14px 0 14px; }
+  .elev-stick .sec-head { flex: none; margin-bottom: 14px; padding-top: 12px; }
+  .elev { flex: 1; min-height: 0; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); gap: 14px; align-items: stretch; }
+  .elev-side { display: flex; flex-direction: column; justify-content: center; gap: 18px; min-height: 0; }
+  .elev-row { grid-template-columns: 1fr; gap: 4px; padding: 14px 0; }
   .elev-row.is-on { padding-inline-start: 0; }
   .elev-no { font-size: 10px; }
-  .elev-name { font-size: 1.2rem; }
-  html[lang="ar"] .elev-name { font-size: 1rem; }
+  .elev-name { font-size: 1.32rem; }
+  html[lang="ar"] .elev-name { font-size: 1.05rem; }
   .elev-text, .elev-count { display: none; grid-column: auto; }
-  .elev-row.is-on .elev-text { display: block; font-size: 13px; line-height: 1.45; animation: elevIn .5s ease both; }
+  .elev-row.is-on .elev-text { display: block; font-size: 13.5px; line-height: 1.45; animation: elevIn .5s ease both; }
   .elev-row.is-on .elev-count { display: block; font-size: 10.5px; animation: elevIn .5s .08s ease both; }
   @keyframes elevIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
   .elev-pips { display: flex; gap: 6px; margin: 0; }
   .elev-pips i { flex: 1; height: 2px; background: var(--line); transition: background .4s ease; }
   .elev-pips i.is-on { background: var(--red); }
-  .elev-sheet { overflow: hidden; padding: 12px 8px 56px; container-type: inline-size; }
+  .elev-sheet { display: flex; flex-direction: column; min-height: 0; overflow: hidden; padding: 12px 8px 56px; container-type: size; }
+  .elev-label { flex: none; margin-bottom: 0; }
   .elev-hint { display: none; }
-  /* Tall enough to fill the screen, narrow enough that the widest pole (about 0.41 of its
-     drawing height) still fits the window: 2.3 x the drawing's width. */
-  .elev-draw { --dh: clamp(220px, min(calc(100svh - var(--hdr) - 190px), (100cqw - 26px) * 2.3), 560px); margin-inline-start: 26px; }
+  /* The active pole's height in large type, in the space above the drawing. */
+  .elev-now { flex: 1; display: grid; align-content: center; min-height: 0; margin: 0; padding-inline-start: 26px; }
+  .elev-now-item { grid-area: 1 / 1; display: grid; gap: 4px; opacity: 0; transform: translateY(8px); transition: opacity .45s ease, transform .45s ease; }
+  .elev-now-item.is-on { opacity: 1; transform: none; }
+  .elev-now b { font-family: var(--display); font-weight: 800; font-size: clamp(1.7rem, 9cqw, 2.6rem); line-height: .95; text-transform: uppercase; color: var(--ink); }
+  /* As tall as the sheet allows, but narrow enough that the widest pole (about 0.41 of its
+     drawing height) still fits the window: at most 2.3 x the drawing's width. */
+  .elev-draw { flex: none; --dh: clamp(200px, min(100cqh - 120px, (100cqw - 26px) * 2.3), 560px); margin-inline-start: 26px; }
   .elev-ruler { z-index: 2; inset-inline-start: -26px; width: 22px; background: #f7f4ee; box-shadow: 0 0 0 10px #f7f4ee; clip-path: inset(-20px 0 -20px -12px); }
   html[dir="rtl"] .elev-ruler { clip-path: inset(-20px -12px -20px 0); }
   .elev-poles {
@@ -1022,6 +1049,17 @@ html[dir="rtl"] .reg-row:hover .reg-go { transform: translateX(-6px); }
   .elev-tag { transition: opacity .4s ease; }
   .elev[data-active] .elev-pole:not(.is-on) .elev-tag { opacity: 0; }
   .elev-person b { display: none; }
+
+  /* Production line: the stage takes all the height the step text leaves. All steps share one
+     cell, so the text box is as tall as the longest step and the stage never jumps. */
+  .line-sticky { height: 100svh; align-items: stretch; padding-bottom: 16px; }
+  .line-grid { height: 100%; grid-template-rows: minmax(0, 1fr) auto; align-items: stretch; }
+  .line-stage { height: auto; min-height: 0; }
+  .line-steps { display: grid; }
+  .line-step { grid-area: 1 / 1; transition: opacity .4s ease, visibility .4s; }
+  .line-step:not(.is-on) { display: grid; opacity: 0; visibility: hidden; }
+  .line-step h3, .line-step.is-on h3 { font-size: 1.4rem; }
+  .line-step p { max-height: none; opacity: 1; margin-top: 8px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

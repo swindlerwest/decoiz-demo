@@ -221,6 +221,21 @@
     setLights(true);
   }
 
+  // Reference logos: each tile's lamp comes on under the pointer (CSS :hover). Touch screens have
+  // no hover, so there the lamps come on one after another, like a street at dusk, when the grid
+  // scrolls into view, and stay on.
+  if (window.matchMedia('(hover: none)').matches && 'IntersectionObserver' in window) {
+    document.querySelectorAll('[data-ref-logos]').forEach((grid) => {
+      const tiles = Array.from(grid.children);
+      const io = new IntersectionObserver((entries) => {
+        if (!entries.some((en) => en.isIntersecting)) return;
+        io.disconnect();
+        tiles.forEach((li, i) => setTimeout(() => li.classList.add('is-lit'), reduce ? 0 : 250 + i * 320));
+      }, { threshold: 0.35 });
+      io.observe(grid);
+    });
+  }
+
   // Elevation sheet: pointing at a pole (or its row) lights that pole and dims the others.
   // On phones (same media query as the CSS) the sheet sits beside the list and stays on screen;
   // scrolling walks through the families: the row opens and the drawing slides to its pole.
@@ -231,12 +246,13 @@
     const strip = el.querySelector('.elev-poles');
     const draw = el.querySelector('.elev-draw');
     const poles = Array.from(el.querySelectorAll('.elev-pole'));
-    const pips = Array.from(el.querySelectorAll('[data-pip]'));
+    const marks = Array.from(el.querySelectorAll('[data-pip], [data-now]'));   // progress pips, height readout
+    const stick = el.closest('.elev-stick') || el;   // the block that stays on screen
     const scrollMode = () => Boolean(track && strip && draw && poles.length) && elevMq.matches;
     const set = (k) => {
       if (k === null) el.removeAttribute('data-active'); else el.dataset.active = k;
       keys.forEach((n) => n.classList.toggle('is-on', n.dataset.elevKey === k));
-      pips.forEach((p) => p.classList.toggle('is-on', p.dataset.pip === k));
+      marks.forEach((m) => m.classList.toggle('is-on', (m.dataset.pip ?? m.dataset.now) === k));
     };
     keys.forEach((n) => {
       n.addEventListener('pointerenter', () => { if (!scrollMode()) set(n.dataset.elevKey); });
@@ -256,9 +272,9 @@
         if (current !== -1) { current = -1; set(null); strip.style.removeProperty('--pan'); }
         return;
       }
-      const stick = parseFloat(getComputedStyle(el).top) || 0;
-      const span = track.offsetHeight - el.offsetHeight;
-      const p = span > 0 ? clamp01((stick - track.getBoundingClientRect().top) / span) : 0;
+      const top = parseFloat(getComputedStyle(stick).top) || 0;
+      const span = track.offsetHeight - stick.offsetHeight;
+      const p = span > 0 ? clamp01((top - track.getBoundingClientRect().top) / span) : 0;
       const k = Math.min(poles.length - 1, Math.floor(p * poles.length));
       if (k !== current) { current = k; set(String(k)); }
       pan(k);
