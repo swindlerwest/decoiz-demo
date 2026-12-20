@@ -94,8 +94,8 @@
       "demo": "L'envoi du formulaire n'est pas connecté dans cette version de présentation. Rien n'a été enregistré."
     },
     "slider": {
-      "pause": "Mettre le diaporama en pause",
-      "play": "Lancer le diaporama"
+      "lights_off": "Éteindre",
+      "lights_on": "Allumer"
     }
   },
   "home": {

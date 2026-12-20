@@ -94,8 +94,8 @@
       "demo": "Das Absenden des Formulars ist in dieser Präsentationsversion nicht angebunden. Es wurde nichts gespeichert."
     },
     "slider": {
-      "pause": "Diashow anhalten",
-      "play": "Diashow starten"
+      "lights_off": "Licht aus",
+      "lights_on": "Licht an"
     }
   },
   "home": {

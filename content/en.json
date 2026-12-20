@@ -94,8 +94,8 @@
       "demo": "Form submission is not connected in this presentation version. Nothing was saved."
     },
     "slider": {
-      "pause": "Pause slideshow",
-      "play": "Play slideshow"
+      "lights_off": "Lights off",
+      "lights_on": "Lights on"
     }
   },
   "home": {

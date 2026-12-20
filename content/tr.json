@@ -94,8 +94,8 @@
       "demo": "Bu tanıtım sürümünde form gönderimi bağlı değil. Bilgiler kaydedilmedi."
     },
     "slider": {
-      "pause": "Gösterimi durdur",
-      "play": "Gösterimi başlat"
+      "lights_off": "Işıkları kapat",
+      "lights_on": "Işıkları aç"
     }
   },
   "home": {
