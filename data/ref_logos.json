@@ -1,0 +1,19 @@
+{
+ "_note": "Full-colour municipality logos for the references grid, in the order of pages.references.munis. Taken from each municipality's own website on 2026-12-21, trimmed and resized (assets/img/ref/*-renk.webp). Istanbul: the official file is a 65x90 px bitmap, so the sharper monochrome copy from decoiz.com.tr was painted in the official blue (#0e3b83) sampled from it. Malatya: only a small colour version exists (2x upscale).",
+ "logos": [
+  "assets/img/ref/istanbul-renk.webp",
+  "assets/img/ref/erzurum-renk.webp",
+  "assets/img/ref/giresun-renk.webp",
+  "assets/img/ref/malatya-renk.webp",
+  "assets/img/ref/sivas-renk.webp",
+  "assets/img/ref/trabzon-renk.webp"
+ ],
+ "sources": [
+  "https://uploads.ibb.istanbul/uploads/ibb_logo_ed767be97d.svg",
+  "https://www.erzurum.bel.tr/kurumlar/erzurum.bel.tr/EBB_Logo.png",
+  "https://giresun.bel.tr/wp-content/uploads/2024/04/logo.png",
+  "https://wcag.malatya.bel.tr/assets/images/belediye_logo.png",
+  "https://www.sivas.bel.tr/public/site-v1/images/sivaslogo.png",
+  "https://www.trabzon.bel.tr/img/logo.png"
+ ]
+}
