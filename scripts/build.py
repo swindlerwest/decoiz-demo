@@ -87,6 +87,27 @@ FAMILY_REP = {
 }
 CUT_BBOX: dict = load(DATA / "cut_bbox.json")   # visible box of each render, for exact cropping
 HERO_SLIDES = ["DCZ-23640", "DCZ-23270", "DCZ-23812", "DCZ-22390", "DCZ-23540"]  # home slider scenes
+# Lamp heads in each slider photo, in image pixels: (x, y, size), one list per pole from the
+# nearest to the farthest. The heads of one pole light together, then the next pole, and so on.
+HERO_LAMPS: dict[str, dict] = {
+    "DCZ-23640": {"size": (1536, 1024), "poles": [
+        [(590, 50, 1), (1218, 58, 1)], [(438, 387, .55), (694, 389, .55)], [(393, 487, .4), (520, 488, .4)],
+        [(373, 531, .3)], [(355, 557, .24)], [(343, 576, .2)],
+        [(333, 590, .16), (325, 601, .14), (318, 611, .12), (312, 620, .1)]]},
+    "DCZ-23270": {"size": (1492, 1054), "poles": [
+        [(902, 95, 1), (428, 368, .9)], [(827, 437, .45), (657, 537, .4)], [(808, 538, .36)], [(803, 590, .26)],
+        [(797, 618, .2)], [(792, 640, .15), (787, 656, .12)]]},
+    "DCZ-23812": {"size": (1536, 1024), "poles": [
+        [(857, 48, 1), (443, 258, .75)], [(905, 316, .5), (705, 421, .42)], [(947, 430, .38)],
+        [(835, 487, .3), (1002, 494, .28)], [(930, 528, .22), (1030, 532, .22)], [(1008, 553, .16), (1045, 535, .16)]]},
+    "DCZ-22390": {"size": (1491, 1055), "poles": [
+        [(530, 157, .8)], [(873, 103, .8)], [(657, 283, .6)], [(925, 250, .65)],
+        [(558, 633, .18), (610, 632, .18)], [(703, 670, .14), (810, 687, .12)]]},
+    "DCZ-23540": {"size": (1600, 893), "poles": [
+        [(793, 64, 1), (1110, 64, 1)], [(683, 236, .55), (830, 236, .55)], [(643, 303, .4), (733, 303, .4)],
+        [(785, 344, .3), (823, 344, .28)], [(843, 353, .24), (877, 353, .22)], [(897, 358, .18), (920, 358, .16)],
+        [(944, 365, .14), (976, 368, .12), (996, 373, .1)]]},
+}
 # Elevation drawing on the home page: one pole of each family, drawn at its real height.
 ELEV_POLES = [
     ("Dekoratif Tasarım Direkler", "DCZ-23270"),
@@ -507,8 +528,16 @@ def hero_slider(lang: str) -> str:
         name = product(lang, code)["name"]
         on = " is-active" if i == 0 else ""
         load_attr = 'fetchpriority="high"' if i == 0 else 'loading="lazy" decoding="async"'
-        slides.append(f'<figure class="hero-slide{on}" data-slide><img class="hero-img" src="/{SCENE_XL[code]}" '
-                      f'alt="{e(name)}" {load_attr}></figure>')
+        spec = HERO_LAMPS.get(code, {"size": (3, 2), "poles": []})
+        iw, ih = spec["size"]
+        last = len(spec["poles"]) - 1
+        lamps = "".join(
+            f'<i class="lamp" style="--x:{x / iw * 100:.2f}%;--y:{y / ih * 100:.2f}%;--s:{s:g};'
+            f'--d:{340 + k * 190}ms;--od:{(last - k) * 70}ms"></i>'
+            for k, pole in enumerate(spec["poles"]) for x, y, s in pole)
+        slides.append(f'<figure class="hero-slide{on}" data-slide><span class="hero-frame" style="--ar:{iw / ih:.4f}">'
+                      f'<img class="hero-img" src="/{SCENE_XL[code]}" alt="{e(name)}" {load_attr}>'
+                      f'<span class="hero-lamps" aria-hidden="true">{lamps}</span></span></figure>')
         index.append(f'<li class="hi-item{on}" data-go="{i}"><button type="button" class="hi-btn" aria-label="{e(name)}">'
                      f'<span class="mono">{i + 1:02d}</span><b>{e(code)}</b><i class="hi-bar"><i></i></i></button>'
                      f'<a class="hi-link" href="{href(lang, product_slug(code))}">{e(name)} →</a></li>')
@@ -527,7 +556,10 @@ def hero_slider(lang: str) -> str:
   </div>
   <div class="hero-index">
     <ol>{"".join(index)}</ol>
-    <button type="button" class="hi-pause" data-pause aria-pressed="false" data-label-pause="{e(ui["slider"]["pause"])}" data-label-play="{e(ui["slider"]["play"])}" aria-label="{e(ui["slider"]["pause"])}"><i></i></button>
+    <button type="button" class="hi-light" data-light data-label-off="{e(ui["slider"]["lights_off"])}" data-label-on="{e(ui["slider"]["lights_on"])}">
+      <svg class="hl-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="hl-beam" d="M19.5 9.5h7l4 13h-15z"/><path class="hl-pole" d="M7 31V7.5Q7 4 10.5 4H19"/><rect class="hl-head" x="18" y="6.4" width="10" height="3.4" rx="1.2"/><path class="hl-base" d="M4 31h6"/></svg>
+      <span class="hl-text">{e(ui["slider"]["lights_off"])}</span>
+    </button>
   </div>
   <div class="container hero-stats">{stats}</div>
 </section>'''
@@ -559,8 +591,14 @@ def elevation(lang: str) -> str:
             poles.append(f'<span class="elev-person" style="--h:1.75">{PERSON_SVG}<b class="mono">{e(h["elev_person"])}</b></span>')
     ticks = "".join(f'<span class="elev-tick" style="--m:{m}">{"<b>" + str(m) + "</b>" if m % 2 == 0 else ""}</span>'
                     for m in range(0, int(ELEV_MAX_M)))
-    return f'''<div class="elev" data-elev>
-  <ol class="elev-rows">{"".join(rows)}</ol>
+    pips = "".join(f'<i data-pip="{i}"></i>' for i in range(len(ELEV_POLES)))
+    # On phones the sheet stays on screen while the page scrolls past it, and each stretch of
+    # scrolling brings the next family's pole to the middle (see site.js).
+    return f'''<div class="elev-track" data-elev-track style="--n:{len(ELEV_POLES)}"><div class="elev" data-elev>
+  <div class="elev-side">
+    <ol class="elev-rows">{"".join(rows)}</ol>
+    <p class="elev-pips" aria-hidden="true">{pips}</p>
+  </div>
   <div class="elev-sheet">
     <p class="elev-label mono"><span>{e(h["elev_label"])}</span><span class="elev-hint">{e(h["elev_hint"])}</span></p>
     <div class="elev-draw" style="--max:{ELEV_MAX_M:g}">
@@ -569,7 +607,7 @@ def elevation(lang: str) -> str:
       <i class="elev-ground" aria-hidden="true"></i>
     </div>
   </div>
-</div>'''
+</div></div>'''
 
 
 def manifest(lang: str) -> str:
