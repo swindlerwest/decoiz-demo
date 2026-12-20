@@ -76,7 +76,10 @@ MEDIA = load(DATA / "media.json")               # written by scripts/fetch_media
 CUT: dict[str, str] = MEDIA["cut"]              # transparent product renders
 SCENE: dict[str, str] = MEDIA["scene"]          # product-in-street photos (640 px)
 SCENE_XL: dict[str, str] = MEDIA["scene_xl"]    # the same scenes at ~1600 px, for large placements
-REF_LOGOS: list[str] = MEDIA["refs"]            # municipality logos, in the order of the references list
+# Municipality logos, in the order of the references list: the full-colour originals from the
+# municipalities' own sites (data/ref_logos.json), else the monochrome copies from decoiz.com.tr.
+REF_LOGOS: list[str] = (load(DATA / "ref_logos.json")["logos"] if (DATA / "ref_logos.json").exists()
+                        else MEDIA["refs"])
 HERO_CODE = "DCZ-23640"                         # the boulevard scene on the home page and entry page
 BAND_CODE = "DCZ-23430"                         # the scene behind the closing band
 FAMILY_REP = {
@@ -503,6 +506,13 @@ PERSON_SVG = ('<svg viewBox="0 0 30 100" aria-hidden="true" focusable="false"><c
 RAL = (("9006", "#a5a8a6"), ("7016", "#383e42"), ("1003", "#f9a800"), ("9005", "#0a0a0a"))
 
 
+def ref_logo(name: str, logo: str) -> str:
+    """One reference tile: dark like a street at night until its lamp comes on (hover, or in
+    turn as the grid scrolls into view on touch screens; see site.js), then the logo in colour."""
+    img = f'<img src="/{logo}" alt="" loading="lazy">' if logo else ""
+    return f'<li><i class="ref-lamp" aria-hidden="true"></i>{img}<span>{e(name)}</span></li>'
+
+
 def legend(ui: dict) -> str:
     return (f'<ul class="legend"><li><i class="sw ex"></i>{e(ui["legend_export"])}</li>'
             f'<li><i class="sw full"></i>{e(ui["legend_full"])}</li>'
@@ -565,14 +575,15 @@ def hero_slider(lang: str) -> str:
 </section>'''
 
 
-def elevation(lang: str) -> str:
-    """One pole of each family drawn at its real height next to a person, like an elevation sheet."""
+def elevation(lang: str, head: str = "") -> str:
+    """One pole of each family drawn at its real height next to a person, like an elevation sheet.
+    `head` (the section heading) goes inside the block that stays on screen on phones."""
     c = CONTENTS[lang]
     h, ui = c["home"], c["ui"]
     counts: dict[str, int] = {}
     for code in TR_CODES:
         counts[family_of(lang, code)] = counts.get(family_of(lang, code), 0) + 1
-    rows, poles = [], []
+    rows, poles, now = [], [], []
     for i, (fam_tr, code) in enumerate(ELEV_POLES):
         f = family_info(lang, fam_tr)
         lo, hi = metres(code)
@@ -587,6 +598,7 @@ def elevation(lang: str) -> str:
             f'<span class="elev-fig">{cut_crop(code)}<i class="elev-glow"></i></span>'
             f'<span class="elev-dim"><b>{e(height_of(product(lang, code)))}</b></span>'
             f'<span class="elev-tag mono">{i + 1:02d} · {e(code)}</span></a>')
+        now.append(f'<span class="elev-now-item" data-now="{i}"><b>{e(height_of(product(lang, code)))}</b></span>')
         if i == len(ELEV_POLES) - 1:
             poles.append(f'<span class="elev-person" style="--h:1.75">{PERSON_SVG}<b class="mono">{e(h["elev_person"])}</b></span>')
     ticks = "".join(f'<span class="elev-tick" style="--m:{m}">{"<b>" + str(m) + "</b>" if m % 2 == 0 else ""}</span>'
@@ -594,18 +606,22 @@ def elevation(lang: str) -> str:
     pips = "".join(f'<i data-pip="{i}"></i>' for i in range(len(ELEV_POLES)))
     # On phones the sheet stays on screen while the page scrolls past it, and each stretch of
     # scrolling brings the next family's pole to the middle (see site.js).
-    return f'''<div class="elev-track" data-elev-track style="--n:{len(ELEV_POLES)}"><div class="elev" data-elev>
+    return f'''<div class="elev-track" data-elev-track style="--n:{len(ELEV_POLES)}"><div class="elev-stick">
+  {head}
+  <div class="elev" data-elev>
   <div class="elev-side">
     <ol class="elev-rows">{"".join(rows)}</ol>
     <p class="elev-pips" aria-hidden="true">{pips}</p>
   </div>
   <div class="elev-sheet">
     <p class="elev-label mono"><span>{e(h["elev_label"])}</span><span class="elev-hint">{e(h["elev_hint"])}</span></p>
+    <p class="elev-now" aria-hidden="true">{"".join(now)}</p>
     <div class="elev-draw" style="--max:{ELEV_MAX_M:g}">
       <div class="elev-ruler" aria-hidden="true">{ticks}<span class="elev-unit mono">{e(h["elev_unit"])}</span></div>
       <div class="elev-poles">{"".join(poles)}</div>
       <i class="elev-ground" aria-hidden="true"></i>
     </div>
+  </div>
   </div>
 </div></div>'''
 
@@ -737,13 +753,11 @@ def page_home(lang: str) -> str:
     featured = "".join(product_card(lang, code) for code in COMMON["featured_codes"])
     refs = []
     for name, logo in zip(c["pages"]["references"]["munis"], REF_LOGOS):
-        logo_html = f'<img src="/{logo}" alt="" loading="lazy">' if logo else ""
-        refs.append(f"<li>{logo_html}<span>{e(name)}</span></li>")
+        refs.append(ref_logo(name, logo))
     return hero_slider(lang) + f'''
 <section class="section paper elev-sec">
   <div class="container">
-    {sec_head("01", nav["products"], h["families_title"])}
-    {elevation(lang)}
+    {elevation(lang, sec_head("01", nav["products"], h["families_title"]))}
   </div>
 </section>
 
@@ -760,7 +774,7 @@ def page_home(lang: str) -> str:
 <section class="section night">
   <div class="container">
     {sec_head("05", nav["references"], h["refs_title"])}
-    <ul class="ref-logos">{"".join(refs)}</ul>
+    <ul class="ref-logos" data-ref-logos>{"".join(refs)}</ul>
   </div>
 </section>
 
@@ -946,14 +960,13 @@ def page_references(lang: str) -> str:
     p = c["pages"]["references"]
     munis = []
     for name, logo in zip(p["munis"], REF_LOGOS):
-        logo_html = f'<img src="/{logo}" alt="" loading="lazy">' if logo else ""
-        munis.append(f"<li>{logo_html}<span>{e(name)}</span></li>")
+        munis.append(ref_logo(name, logo))
     countries = "".join(export_link_item(lang, iso) for iso in COMMON["export_codes"])
     return hero(p["eyebrow"], p["title"], p["lead"]) + scene_band(lang, "DCZ-23540") + f'''
 <section class="section light">
   <div class="container">
     {sec_head("01", p["eyebrow"], p["munis_title"])}
-    <ul class="ref-logos">{"".join(munis)}</ul>
+    <ul class="ref-logos" data-ref-logos>{"".join(munis)}</ul>
   </div>
 </section>
 <section class="section night">
