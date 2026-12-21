@@ -138,6 +138,10 @@ BASE_PATH = f"/{_base}" if _base else ""
 # robots.txt) and the footer says that this is a design proposal, not the company's own site.
 DEMO = os.environ.get("DECOIZ_DEMO", "").lower() not in ("", "0", "false", "no")
 TR_CODES = sorted(PRODUCTS_LIVE["tr"])
+# Product-family pages (/<lang>/products/<slug>/): the same four groups as the category pages of the
+# live decoiz.com.tr, so each old category address has a page with the same products to move to.
+CATEGORIES: list[dict] = COMMON["categories"]
+CATEGORY_OF_FAMILY = {fam: cat for cat in CATEGORIES for fam in cat["families"]}
 
 
 def e(value) -> str:
@@ -214,6 +218,40 @@ def family_of(lang: str, code: str) -> str:
 
 def family_info(lang: str, fam_tr: str) -> dict:
     return CONTENTS[lang]["families"][fam_tr]
+
+
+def category_slug(cat: dict) -> str:
+    return "products/" + cat["slug"]
+
+
+def category_codes(cat: dict) -> list[str]:
+    """The products of a category, family by family in the category's order."""
+    return [code for fam in cat["families"] for code in TR_CODES if PRODUCTS_LIVE["tr"][code]["family"] == fam]
+
+
+def family_href(lang: str, fam_tr: str) -> str:
+    """The category page that holds a family, else the product list filtered to it."""
+    cat = CATEGORY_OF_FAMILY.get(fam_tr)
+    if cat:
+        return href(lang, category_slug(cat))
+    return f'{href(lang, "products")}?family={family_info(lang, fam_tr)["id"]}'
+
+
+def category_facts(lang: str, cat: dict) -> list[str]:
+    """['46 model', '3–12 m boy']: number of models and the height range of the poles in metres
+    (bollards and benches, measured in millimetres, are left out of the range)."""
+    ui = CONTENTS[lang]["categories"]["ui"]
+    codes = category_codes(cat)
+    spans = [metres(x) for x in codes
+             if "Metre" in height_of(product("tr", x)) and family_of(lang, x) != "Bolard ve Aydınlatmalı Bank"]
+    lo, hi = min(s[0] for s in spans), max(s[1] for s in spans)
+    return [ui["count"].replace("{n}", str(len(codes))),
+            ui["height"].replace("{lo}", f"{lo:g}").replace("{hi}", f"{hi:g}")]
+
+
+def category_desc(lang: str, cat: dict) -> str:
+    ui = CONTENTS[lang]["categories"]["ui"]
+    return CONTENTS[lang]["categories"][cat["key"]]["desc"].replace("{facts}", ui["sep"].join(category_facts(lang, cat)))
 
 
 def lamp_pole(x: float, base: float, top: float, arms: int = 1, delay: float = 0.0, arm_len: float = 46) -> str:
@@ -635,7 +673,7 @@ def elevation(lang: str, head: str = "") -> str:
     for i, (fam_tr, code) in enumerate(ELEV_POLES):
         f = family_info(lang, fam_tr)
         lo, hi = metres(code)
-        link = f'{href(lang, "products")}?family={f["id"]}'
+        link = family_href(lang, fam_tr)
         rows.append(
             f'<li><a class="elev-row" href="{link}" data-elev-key="{i}"><span class="elev-no mono">{i + 1:02d}</span>'
             f'<span class="elev-name">{e(f["label"])}</span><span class="elev-text">{e(f["text"])}</span>'
@@ -1157,7 +1195,10 @@ def page_products(lang: str) -> str:
             f'<button class="chip" type="button" data-filter="{f["id"]}" aria-pressed="false">{e(f["label"])} <span>{counts.get(fam_tr, 0)}</span></button>'
         )
     cards = "".join(product_card(lang, code) for code in TR_CODES)
-    return hero(p["eyebrow"], p["title"], p["lead"]) + f'''
+    cats = "".join(f'<a href="{href(lang, category_slug(cat))}">{e(c["categories"][cat["key"]]["title"])}'
+                   f'<span>{len(category_codes(cat))}</span></a>' for cat in CATEGORIES)
+    cat_nav = f'<nav class="cat-nav" aria-label="{e(c["home"]["families_title"])}">{cats}</nav>'
+    return hero(p["eyebrow"], p["title"], p["lead"], cat_nav) + f'''
 <section class="section light">
   <div class="container">
     <div class="chips filters" role="group" aria-label="{e(prod["family"])}">{"".join(chips)}</div>
@@ -1180,8 +1221,10 @@ def page_product(lang: str, code: str) -> str:
     related_cards = "".join(product_card(lang, x) for x in related)
     add_label = ui["cta"]["add"]
     added_label = ui["cta"]["added"]
+    cat = CATEGORY_OF_FAMILY.get(fam_tr)
+    fam_name = c["categories"][cat["key"]]["title"] if cat else fam["label"]
     crumbs = (f'<a href="{href(lang, "products")}">{e(ui["nav"]["products"])}</a> / '
-              f'<a href="{href(lang, "products")}?family={fam["id"]}">{e(fam["label"])}</a> / <span>{e(code)}</span>')
+              f'<a href="{family_href(lang, fam_tr)}">{e(fam_name)}</a> / <span>{e(code)}</span>')
     height = height_of(p)
     dim = f'<span class="sc-dim" aria-hidden="true"><i></i><b>{e(height)}</b></span>' if height else ""
     in_family = [x for x in TR_CODES if family_of(lang, x) == fam_tr]
@@ -1219,6 +1262,59 @@ def page_product(lang: str, code: str) -> str:
     <p class="cta-inline"><a class="btn btn-ghost" href="{href(lang, "products")}">{e(ui["cta"]["back"])} →</a></p>
   </div>
 </section>
+'''
+
+
+def page_category(lang: str, cat: dict) -> str:
+    """One product-family page: what the family is for, all of its models (grouped by sub-family
+    when it has several), how to choose, related articles and the other families."""
+    c = CONTENTS[lang]
+    ui = c["ui"]
+    cu = c["categories"]["ui"]
+    t = c["categories"][cat["key"]]
+    facts = "".join(f'<span class="chip-static">{e(x)}</span>' for x in category_facts(lang, cat))
+    crumbs = f'<a href="{href(lang, "products")}">{e(ui["nav"]["products"])}</a> / <span>{e(t["title"])}</span>'
+    groups = []
+    for fam_tr in cat["families"]:
+        codes = [x for x in category_codes(cat) if family_of(lang, x) == fam_tr]
+        head = ""
+        if len(cat["families"]) > 1:
+            head = f'<h3 class="cat-sub">{e(family_info(lang, fam_tr)["label"])}<span>{len(codes)}</span></h3>'
+        groups.append(f'{head}<div class="grid-5 product-grid">{"".join(product_card(lang, x) for x in codes)}</div>')
+    points = row_items([(p["t"], f'<p>{e(p["x"])}</p>', "") for p in t["points"]])
+    articles = "".join(f'<li><a href="{href(lang, "blog/" + s)}">{e(article_text(s, lang, "title"))}</a></li>'
+                       for s in cat["articles"])
+    others = "".join(f'<li><a href="{href(lang, category_slug(o))}">{e(c["categories"][o["key"]]["title"])}</a></li>'
+                     for o in CATEGORIES if o is not cat)
+    others += f'<li><a href="{href(lang, "products")}">{e(ui["cta"]["back"])}</a></li>'
+    return hero(ui["nav"]["products"], t["title"], t["lead"], f'<p class="cat-facts">{facts}</p>', "long") + f'''
+<section class="section light">
+  <div class="container">
+    <nav class="crumbs" aria-label="breadcrumb">{crumbs}</nav>
+    {sec_head("01", t["title"], cu["models"])}
+    {"".join(groups)}
+  </div>
+</section>
+{scene_band(lang, cat["scene"])}
+<section class="section paper">
+  <div class="container">
+    {sec_head("02", t["title"], cu["points_title"])}
+    {points}
+  </div>
+</section>
+<section class="section light">
+  <div class="container split">
+    <div>
+      <h2>{e(cu["articles"])}</h2>
+      <ul class="list">{articles}</ul>
+    </div>
+    <div class="card">
+      <h2>{e(cu["others"])}</h2>
+      <ul class="list">{others}</ul>
+    </div>
+  </div>
+</section>
+{cta_band(lang)}
 '''
 
 
@@ -1411,6 +1507,26 @@ def product_obj(lang: str, code: str) -> dict:
     if PHOTOS.get(code):
         obj["image"] = f"{SITE_URL}/{PHOTOS[code]}"
     return obj
+
+
+def category_obj(lang: str, cat: dict) -> dict:
+    """CollectionPage with the list of its products, and the breadcrumb trail."""
+    c = CONTENTS[lang]
+    t = c["categories"][cat["key"]]
+    url = canonical_url(lang, category_slug(cat))
+    items = [{"@type": "ListItem", "position": i, "url": canonical_url(lang, product_slug(code)),
+              "name": product(lang, code)["name"]} for i, code in enumerate(category_codes(cat), 1)]
+    return {
+        "@context": "https://schema.org",
+        "@graph": [
+            {"@type": "CollectionPage", "name": t["title"], "description": t["lead"], "url": url, "inLanguage": lang,
+             "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": items}},
+            {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Decoiz", "item": canonical_url(lang, "")},
+                {"@type": "ListItem", "position": 2, "name": c["ui"]["nav"]["products"], "item": canonical_url(lang, "products")},
+                {"@type": "ListItem", "position": 3, "name": t["title"], "item": url}]},
+        ],
+    }
 
 
 def article_obj(lang: str, slug: str) -> dict:
@@ -1768,6 +1884,14 @@ def build() -> None:
             write(DIST / lang / "export" / EXPORT_SLUG[iso] / "index.html",
                   render_page(lang, path, title, desc, page_export(lang, iso)))
             urls.append(canonical_url(lang, path))
+            pages_written += 1
+        for cat in CATEGORIES:
+            slug = category_slug(cat)
+            title = f'{c["categories"][cat["key"]]["title"]} · {c["site_title"]}'
+            write(DIST / lang / slug / "index.html",
+                  render_page(lang, slug, title, category_desc(lang, cat), page_category(lang, cat),
+                              jsonld_block(category_obj(lang, cat))))
+            urls.append(canonical_url(lang, slug))
             pages_written += 1
         for code in TR_CODES:
             slug = product_slug(code)

@@ -130,6 +130,10 @@ def check_pages() -> None:
     for iso, info in export.items():
         compare_pages(f"export/{info['slug']}")
         compared += 1
+    # Product-family pages share one template, so their structure is compared.
+    for cat in load(DATA / "../content/common.json")["categories"]:
+        compare_pages(f"products/{cat['slug']}")
+        compared += 1
     # Blog articles are the site's own article texts, which differ in length per language
     # (German and Russian show the Turkish text). Only their existence is checked.
     for slug in load(DATA / "blog.json")["articles"]:
