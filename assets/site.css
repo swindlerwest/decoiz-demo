@@ -480,6 +480,13 @@ html[lang="ar"] .statement { font-family: Tahoma, sans-serif; font-size: 1.3rem;
 .list li a::after { content: "→"; color: var(--mute); }
 .list li a:hover { color: var(--red); }
 .chip-static { display: inline-block; border: 1px solid var(--ink); padding: 6px 12px; font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
+/* Product-family pages: facts under the title, sub-family headings; family links on the product list. */
+.cat-facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 0; }
+.cat-sub { display: flex; align-items: baseline; gap: 8px; margin: clamp(30px, 4vw, 48px) 0 16px; }
+.cat-sub span, .cat-nav a span { font-family: var(--mono); font-size: 11px; font-weight: 400; color: var(--mute); }
+.cat-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+.cat-nav a { display: inline-flex; align-items: baseline; gap: 8px; border: 1px solid var(--ink); padding: 9px 14px; text-decoration: none; font-weight: 600; line-height: 1.25; }
+.cat-nav a:hover { border-color: var(--red); color: var(--red); }
 .note-box { padding: 16px 20px; margin-bottom: 26px; color: var(--text-2); background-color: rgba(255, 217, 142, .22); }
 .cta-inline { margin-top: 34px; }
 .crumbs { color: var(--mute); margin-bottom: 26px; }
