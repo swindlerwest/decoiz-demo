@@ -544,5 +544,92 @@
       "region_label": "Région",
       "cta": "Envoyer une demande d'export"
     }
+  },
+  "categories": {
+    "ui": {
+      "models": "Modèles",
+      "points_title": "À savoir avant de choisir",
+      "articles": "Articles liés",
+      "others": "Autres familles de produits",
+      "count": "{n} modèles",
+      "height": "{lo}–{hi} m de haut",
+      "sep": ", "
+    },
+    "decorative": {
+      "title": "Poteaux d'éclairage décoratifs",
+      "lead": "Des poteaux de design qui donnent leur identité aux places, boulevards et entrées de ville : motifs découpés au laser, logos à LED, crosses sur mesure.",
+      "desc": "Poteaux d'éclairage décoratifs pour places, boulevards et entrées de ville : motifs découpés au laser. {facts}. Decoiz.",
+      "points": [
+        {
+          "t": "Où les utiliser",
+          "x": "Places, boulevards, entrées de ville et larges trottoirs. Le jour, le poteau est du mobilier urbain ; la nuit, la signature lumineuse de la ville."
+        },
+        {
+          "t": "Conçus pour chaque ville",
+          "x": "Motif, forme de crosse et panneau de logo s'adaptent à l'identité de la commune ; les panneaux découpés au laser peuvent être éclairés de l'intérieur par LED."
+        },
+        {
+          "t": "Matériau et finition",
+          "x": "Fût en acier ST37, galvanisation à chaud selon EN ISO 1461 et ASTM A123, teintes RAL 9006, 7016 ou 1003."
+        }
+      ]
+    },
+    "tedas": {
+      "title": "Poteaux d'éclairage type TEDAŞ",
+      "lead": "Poteaux de trottoir et de terre-plein conçus et fabriqués selon les normes TEDAŞ, prêts pour les cahiers des charges des appels d'offres publics.",
+      "desc": "Poteaux d'éclairage type TEDAŞ : poteaux de trottoir et de terre-plein aux normes TEDAŞ, pour les appels d'offres. {facts}.",
+      "points": [
+        {
+          "t": "Trottoirs et terre-pleins",
+          "x": "Du poteau de trottoir à une crosse au poteau de terre-plein à deux crosses, en plusieurs hauteurs et portées."
+        },
+        {
+          "t": "Fabriqués selon le cahier des charges",
+          "x": "Conception et fabrication selon les normes TEDAŞ ; galvanisation à chaud conforme à EN ISO 1461 et ASTM A123."
+        },
+        {
+          "t": "Options décoratives",
+          "x": "Logo à LED, panneaux de fût découpés au laser et teintes RAL peuvent s'ajouter au poteau standard."
+        }
+      ]
+    },
+    "park": {
+      "title": "Poteaux d'éclairage pour parcs et jardins",
+      "lead": "Poteaux en aluminium et en acier pour allées, parcs, résidences et jardins, avec bornes et bancs lumineux qui complètent le paysage.",
+      "desc": "Poteaux d'éclairage pour parcs et jardins : poteaux en aluminium, bornes et bancs lumineux pour allées, parcs et résidences. {facts}.",
+      "points": [
+        {
+          "t": "Une lumière à l'échelle du piéton",
+          "x": "Les poteaux de 3 à 6 mètres éclairent les allées à l'échelle du piéton ; bornes et bancs lumineux complètent le paysage."
+        },
+        {
+          "t": "Fûts en profilé aluminium",
+          "x": "Les fûts en profilé aluminium 6063 sont légers, faciles à transporter et à poser ; des modèles en acier existent aussi."
+        },
+        {
+          "t": "Couleurs et détails",
+          "x": "RAL 9006, 7016 et 1003 ; options de logo à LED, de luminaires sphériques et de panneaux à motifs."
+        }
+      ]
+    },
+    "street": {
+      "title": "Poteaux d'éclairage routier",
+      "lead": "Grands poteaux à deux crosses et consoles décoratives pour terre-pleins, grandes voies, carrefours et places, pour la sécurité routière.",
+      "desc": "Poteaux d'éclairage routier : grands poteaux à deux crosses pour terre-pleins, carrefours et places. {facts}. Decoiz, Ankara.",
+      "points": [
+        {
+          "t": "Terre-pleins, carrefours et places",
+          "x": "Poteaux à deux crosses qui éclairent les deux chaussées depuis le terre-plein, et modèles dédiés aux carrefours et aux places."
+        },
+        {
+          "t": "Poteaux de type irakien",
+          "x": "Cette famille comprend aussi les poteaux de type irakien : modèles en tube d'acier de 6 à 12 mètres pour terre-pleins et trottoirs."
+        },
+        {
+          "t": "Matériau et finition",
+          "x": "Fût en acier ST37, galvanisation à chaud selon EN ISO 1461 et ASTM A123, teintes RAL et panneaux de logo à LED."
+        }
+      ]
+    }
   }
 }

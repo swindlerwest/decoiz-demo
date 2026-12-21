@@ -544,5 +544,92 @@
       "region_label": "Bölge",
       "cta": "İhracat talebi gönderin"
     }
+  },
+  "categories": {
+    "ui": {
+      "models": "Modeller",
+      "points_title": "Seçerken bilmeniz gerekenler",
+      "articles": "İlgili yazılar",
+      "others": "Diğer ürün aileleri",
+      "count": "{n} model",
+      "height": "{lo}–{hi} m boy",
+      "sep": ", "
+    },
+    "decorative": {
+      "title": "Dekoratif aydınlatma direkleri",
+      "lead": "Meydan, bulvar ve kent girişlerine kimlik kazandıran tasarım direkler: lazer kesim desenler, LED'li logo panelleri ve özel kol formları.",
+      "desc": "Dekoratif aydınlatma direkleri: meydan, bulvar ve kent girişleri için lazer kesim desenli, logo panelli tasarım direkler. {facts}. Decoiz, Ankara.",
+      "points": [
+        {
+          "t": "Nerede kullanılır",
+          "x": "Meydanlar, bulvarlar, kent girişleri ve geniş yaya kaldırımları. Direk gündüz bir kent mobilyası, gece kentin ışıklı imzasıdır."
+        },
+        {
+          "t": "Kente özel tasarım",
+          "x": "Desen, kol formu ve logo paneli belediyenin kimliğine göre uyarlanır; lazer kesim paneller LED ile içeriden aydınlatılabilir."
+        },
+        {
+          "t": "Malzeme ve yüzey",
+          "x": "ST37 çelik gövde, EN ISO 1461 ve ASTM A123'e uygun sıcak daldırma galvaniz, RAL 9006, 7016 veya 1003 renk seçenekleri."
+        }
+      ]
+    },
+    "tedas": {
+      "title": "TEDAŞ tip aydınlatma direkleri",
+      "lead": "TEDAŞ standartlarına uygun tasarlanan ve üretilen kaldırım ve refüj direkleri; belediye ve kamu ihalelerinin teknik şartnamelerine hazır.",
+      "desc": "TEDAŞ tip aydınlatma direkleri: TEDAŞ standartlarına uygun, şartnameye hazır kaldırım ve refüj direkleri. {facts}. Decoiz, Ankara.",
+      "points": [
+        {
+          "t": "Kaldırım ve refüj için",
+          "x": "Tek kollu kaldırım direklerinden çift kollu refüj direklerine; farklı boy ve konsol açıklıklarında modeller."
+        },
+        {
+          "t": "Şartnameye uygun üretim",
+          "x": "TEDAŞ standartlarına uygun tasarım ve üretim; sıcak daldırma galvaniz EN ISO 1461 ve ASTM A123'e uygundur."
+        },
+        {
+          "t": "Dekoratif seçenekler",
+          "x": "Standart gövdeye LED'li logo, lazer kesim gövde paneli ve RAL renk seçenekleri eklenebilir."
+        }
+      ]
+    },
+    "park": {
+      "title": "Park ve bahçe aydınlatma direkleri",
+      "lead": "Yaya yolları, parklar, site ve rezidans bahçeleri için alüminyum ve çelik direkler; peyzajı tamamlayan aydınlatmalı bolardlar ve banklar.",
+      "desc": "Park ve bahçe aydınlatma direkleri: yaya yolları, parklar ve siteler için alüminyum direkler, bolardlar ve ışıklı banklar. {facts}. Decoiz, Ankara.",
+      "points": [
+        {
+          "t": "Yaya ölçeğinde ışık",
+          "x": "3–6 metrelik direkler yürüyüş yollarını yaya ölçeğinde aydınlatır; bolardlar ve aydınlatmalı banklar peyzajı tamamlar."
+        },
+        {
+          "t": "Alüminyum profil gövde",
+          "x": "6063 alüminyum profil gövdeler hafiftir, kolay taşınır ve monte edilir; çelik gövdeli modeller de vardır."
+        },
+        {
+          "t": "Renk ve detay",
+          "x": "RAL 9006, 7016 ve 1003 renkleri; LED'li logo, küre armatür ve desenli panel seçenekleri."
+        }
+      ]
+    },
+    "street": {
+      "title": "Yol aydınlatma direkleri",
+      "lead": "Refüj, geniş yol, kavşak ve meydanlar için çift kollu ve dekoratif konsollu yüksek direkler; yol güvenliği ve düzenli ışık dağılımı için.",
+      "desc": "Yol aydınlatma direkleri: refüj, geniş yol, kavşak ve meydanlar için çift kollu, dekoratif konsollu yüksek direkler. {facts}. Decoiz, Ankara.",
+      "points": [
+        {
+          "t": "Refüj, kavşak ve meydan",
+          "x": "Orta refüjden iki yönü birden aydınlatan çift kollu direkler; kavşak ve meydanlar için ayrı modeller."
+        },
+        {
+          "t": "Irak tipi direkler",
+          "x": "Bu ailede Irak tipi direkler de yer alır: refüj ve kaldırım için 6–12 metre, çelik boru gövdeli modeller."
+        },
+        {
+          "t": "Malzeme ve yüzey",
+          "x": "ST37 çelik gövde, EN ISO 1461 ve ASTM A123'e uygun sıcak daldırma galvaniz, RAL renk seçenekleri ve LED'li logo panelleri."
+        }
+      ]
+    }
   }
 }

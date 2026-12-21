@@ -375,5 +375,58 @@
       "de": "Afrika",
       "ru": "Африка"
     }
-  }
+  },
+  "categories": [
+    {
+      "key": "decorative",
+      "slug": "decorative-lighting-poles",
+      "families": [
+        "Dekoratif Tasarım Direkler"
+      ],
+      "scene": "DCZ-23270",
+      "articles": [
+        "decorative-pole-uses",
+        "city-identity-decorative-lighting"
+      ]
+    },
+    {
+      "key": "tedas",
+      "slug": "tedas-type-lighting-poles",
+      "families": [
+        "Tedaş Tip Onaylı Direkler"
+      ],
+      "scene": "DCZ-22180",
+      "articles": [
+        "what-is-a-tedas-type-lighting-pole",
+        "tender-technical-specification"
+      ]
+    },
+    {
+      "key": "park",
+      "slug": "park-and-garden-lighting-poles",
+      "families": [
+        "Park ve Bahçe Direkleri",
+        "Alüminyum Profil Direkler",
+        "Bolard ve Aydınlatmalı Bank"
+      ],
+      "scene": "DCZ-23311",
+      "articles": [
+        "choose-park-garden-poles",
+        "steel-or-aluminium-lighting-pole"
+      ]
+    },
+    {
+      "key": "street",
+      "slug": "street-lighting-poles",
+      "families": [
+        "Yol ve Refüj Direkleri",
+        "Irak Tip Direkler"
+      ],
+      "scene": "DCZ-23640",
+      "articles": [
+        "lighting-pole-height-and-spacing",
+        "led-street-lighting-energy-savings"
+      ]
+    }
+  ]
 }

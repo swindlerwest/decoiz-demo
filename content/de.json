@@ -544,5 +544,92 @@
       "region_label": "Region",
       "cta": "Exportanfrage senden"
     }
+  },
+  "categories": {
+    "ui": {
+      "models": "Modelle",
+      "points_title": "Worauf es bei der Auswahl ankommt",
+      "articles": "Passende Artikel",
+      "others": "Weitere Produktfamilien",
+      "count": "{n} Modelle",
+      "height": "{lo}–{hi} m hoch",
+      "sep": ", "
+    },
+    "decorative": {
+      "title": "Dekorative Lichtmaste",
+      "lead": "Designmaste, die Plätzen, Boulevards und Stadteinfahrten ein Gesicht geben – mit lasergeschnittenen Mustern, LED-Logopaneelen und eigenen Auslegern.",
+      "desc": "Dekorative Lichtmaste für Plätze, Boulevards und Stadteinfahrten: lasergeschnittene Muster, Logopaneele, eigene Ausleger. {facts}. Decoiz.",
+      "points": [
+        {
+          "t": "Einsatzbereiche",
+          "x": "Plätze, Boulevards, Stadteinfahrten und breite Gehwege. Tagsüber Stadtmobiliar, nachts die leuchtende Signatur der Stadt."
+        },
+        {
+          "t": "Für jede Stadt gestaltet",
+          "x": "Muster, Auslegerform und Logopaneel werden an das Erscheinungsbild der Kommune angepasst; lasergeschnittene Paneele lassen sich von innen mit LED beleuchten."
+        },
+        {
+          "t": "Material und Oberfläche",
+          "x": "Schaft aus Stahl ST37, feuerverzinkt nach EN ISO 1461 und ASTM A123, in RAL 9006, 7016 oder 1003."
+        }
+      ]
+    },
+    "tedas": {
+      "title": "Lichtmaste nach TEDAŞ-Typ",
+      "lead": "Gehweg- und Mittelstreifenmaste, nach TEDAŞ-Standards entwickelt und gefertigt – bereit für die technischen Vorgaben öffentlicher Ausschreibungen.",
+      "desc": "Lichtmaste nach TEDAŞ-Typ: Gehweg- und Mittelstreifenmaste nach TEDAŞ-Standards, bereit für Ausschreibungen. {facts}. Decoiz, Ankara.",
+      "points": [
+        {
+          "t": "Für Gehwege und Mittelstreifen",
+          "x": "Vom einarmigen Gehwegmast bis zum zweiarmigen Mittelstreifenmast, in verschiedenen Höhen und Auslegerweiten."
+        },
+        {
+          "t": "Gefertigt nach Vorgabe",
+          "x": "Entwicklung und Fertigung nach TEDAŞ-Standards; Feuerverzinkung nach EN ISO 1461 und ASTM A123."
+        },
+        {
+          "t": "Dekorative Optionen",
+          "x": "LED-Logo, lasergeschnittene Schaftpaneele und RAL-Farben lassen sich zum Standardmast ergänzen."
+        }
+      ]
+    },
+    "park": {
+      "title": "Lichtmaste für Parks und Gärten",
+      "lead": "Maste aus Aluminium und Stahl für Fußwege, Parks, Wohnanlagen und Gärten, dazu Leuchtpoller und beleuchtete Bänke für die Landschaft.",
+      "desc": "Lichtmaste für Parks und Gärten: Aluminiummaste, Poller und beleuchtete Bänke für Fußwege, Parks und Wohnanlagen. {facts}. Decoiz.",
+      "points": [
+        {
+          "t": "Licht im Fußgängermaßstab",
+          "x": "Maste von 3–6 Metern beleuchten Fußwege im Fußgängermaßstab; Poller und beleuchtete Bänke ergänzen die Landschaft."
+        },
+        {
+          "t": "Schäfte aus Aluminiumprofil",
+          "x": "Schäfte aus Aluminiumprofil 6063 sind leicht, gut zu transportieren und zu montieren; es gibt auch Modelle aus Stahl."
+        },
+        {
+          "t": "Farbe und Details",
+          "x": "RAL 9006, 7016 und 1003; Optionen für LED-Logos, Kugelleuchten und gemusterte Paneele."
+        }
+      ]
+    },
+    "street": {
+      "title": "Straßenbeleuchtungsmaste",
+      "lead": "Hohe zweiarmige Maste mit dekorativen Auslegern für Mittelstreifen, breite Straßen, Kreuzungen und Plätze – für Verkehrssicherheit und gleichmäßiges Licht.",
+      "desc": "Straßenbeleuchtungsmaste: hohe zweiarmige Maste mit dekorativen Auslegern für Mittelstreifen, Kreuzungen und Plätze. {facts}. Decoiz.",
+      "points": [
+        {
+          "t": "Mittelstreifen, Kreuzungen, Plätze",
+          "x": "Zweiarmige Maste, die vom Mittelstreifen aus beide Fahrbahnen beleuchten, sowie eigene Modelle für Kreuzungen und Plätze."
+        },
+        {
+          "t": "Maste nach Irak-Typ",
+          "x": "Zu dieser Familie gehören auch Maste nach Irak-Typ: Stahlrohrmodelle von 6–12 Metern für Mittelstreifen und Gehwege."
+        },
+        {
+          "t": "Material und Oberfläche",
+          "x": "Schaft aus Stahl ST37, feuerverzinkt nach EN ISO 1461 und ASTM A123, RAL-Farben und LED-Logopaneele."
+        }
+      ]
+    }
   }
 }

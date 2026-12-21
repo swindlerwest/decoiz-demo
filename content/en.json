@@ -544,5 +544,92 @@
       "region_label": "Region",
       "cta": "Send an export request"
     }
+  },
+  "categories": {
+    "ui": {
+      "models": "Models",
+      "points_title": "What to know when choosing",
+      "articles": "Related articles",
+      "others": "Other product families",
+      "count": "{n} models",
+      "height": "{lo}–{hi} m high",
+      "sep": ", "
+    },
+    "decorative": {
+      "title": "Decorative lighting poles",
+      "lead": "Design poles that give squares, boulevards and city gateways their identity, with laser-cut patterns, LED logo panels and custom arm shapes.",
+      "desc": "Decorative lighting poles for squares, boulevards and city gateways: laser-cut patterns, logo panels, custom arms. {facts}. Decoiz, Ankara.",
+      "points": [
+        {
+          "t": "Where they are used",
+          "x": "Squares, boulevards, city gateways and wide pavements. By day the pole is street furniture; at night it is the city's signature in light."
+        },
+        {
+          "t": "Designed for each city",
+          "x": "Pattern, arm shape and logo panel are adapted to the municipality's identity; laser-cut panels can be lit from within by LEDs."
+        },
+        {
+          "t": "Material and finish",
+          "x": "ST37 steel shaft, hot-dip galvanized to EN ISO 1461 and ASTM A123, in RAL 9006, 7016 or 1003."
+        }
+      ]
+    },
+    "tedas": {
+      "title": "TEDAŞ-type lighting poles",
+      "lead": "Pavement and median poles designed and manufactured to TEDAŞ standards, ready for the technical specifications of municipal and public tenders.",
+      "desc": "TEDAŞ-type lighting poles: pavement and median poles built to TEDAŞ standards, ready for tender specifications. {facts}. Decoiz, Ankara.",
+      "points": [
+        {
+          "t": "For pavements and medians",
+          "x": "From single-arm pavement poles to double-arm median poles, in a range of heights and arm spans."
+        },
+        {
+          "t": "Built to specification",
+          "x": "Designed and made to TEDAŞ standards; hot-dip galvanizing complies with EN ISO 1461 and ASTM A123."
+        },
+        {
+          "t": "Decorative options",
+          "x": "LED logos, laser-cut shaft panels and RAL colours can be added to the standard pole."
+        }
+      ]
+    },
+    "park": {
+      "title": "Park and garden lighting poles",
+      "lead": "Aluminium and steel poles for footpaths, parks, residential estates and gardens, with lit bollards and benches that complete the landscape.",
+      "desc": "Park and garden lighting poles: aluminium poles, bollards and lit benches for footpaths, parks and residential estates. {facts}. Decoiz, Ankara.",
+      "points": [
+        {
+          "t": "Light at walking scale",
+          "x": "Poles of 3–6 metres light footpaths at pedestrian scale; bollards and lit benches complete the landscape."
+        },
+        {
+          "t": "Aluminium profile shafts",
+          "x": "6063 aluminium profile shafts are light and easy to transport and install; steel models are also available."
+        },
+        {
+          "t": "Colour and detail",
+          "x": "RAL 9006, 7016 and 1003; options for LED logos, globe luminaires and patterned panels."
+        }
+      ]
+    },
+    "street": {
+      "title": "Street lighting poles",
+      "lead": "Tall double-arm poles with decorative brackets for medians, wide roads, junctions and squares, designed for road safety and even light.",
+      "desc": "Street lighting poles: tall double-arm poles with decorative brackets for medians, wide roads, junctions and squares. {facts}. Decoiz, Ankara.",
+      "points": [
+        {
+          "t": "Medians, junctions and squares",
+          "x": "Double-arm poles that light both carriageways from the median, plus dedicated models for junctions and squares."
+        },
+        {
+          "t": "Iraq-type poles",
+          "x": "This family also includes Iraq-type poles: 6–12 metre steel tube models for medians and pavements."
+        },
+        {
+          "t": "Material and finish",
+          "x": "ST37 steel shaft, hot-dip galvanized to EN ISO 1461 and ASTM A123, RAL colour options and LED logo panels."
+        }
+      ]
+    }
   }
 }
